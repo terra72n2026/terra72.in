@@ -1,0 +1,295 @@
+'use client';
+
+import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import Lenis from 'lenis';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+gsap.registerPlugin(ScrollTrigger);
+
+export interface LightboxItem {
+  src: string;
+  caption?: string;
+}
+
+interface LightboxContextValue {
+  openLightbox: (items: LightboxItem[], startIndex?: number) => void;
+  closeLightbox: () => void;
+}
+
+interface EnquiryContextValue {
+  openEnquiryPopup: () => void;
+  closeEnquiryPopup: () => void;
+}
+
+const LightboxContext = createContext<LightboxContextValue>({
+  openLightbox: () => {},
+  closeLightbox: () => {},
+});
+
+const EnquiryContext = createContext<EnquiryContextValue>({
+  openEnquiryPopup: () => {},
+  closeEnquiryPopup: () => {},
+});
+
+export function useLightbox() {
+  return useContext(LightboxContext);
+}
+
+export function useEnquiryPopup() {
+  return useContext(EnquiryContext);
+}
+
+export function SiteProviders({ children }: { children: React.ReactNode }) {
+  // Lightbox state
+  const [lbItems, setLbItems] = useState<LightboxItem[]>([]);
+  const [lbIndex, setLbIndex] = useState(0);
+  const [lbOpen, setLbOpen] = useState(false);
+
+  // Enquiry popup modal state
+  const [popupOpen, setPopupOpen] = useState(false);
+
+  const openLightbox = useCallback((items: LightboxItem[], startIndex = 0) => {
+    if (!items.length) return;
+    setLbItems(items);
+    setLbIndex(startIndex);
+    setLbOpen(true);
+  }, []);
+
+  const closeLightbox = useCallback(() => {
+    setLbOpen(false);
+  }, []);
+
+  const prevLightbox = useCallback(() => {
+    setLbIndex((prev) => (lbItems.length ? (prev - 1 + lbItems.length) % lbItems.length : 0));
+  }, [lbItems.length]);
+
+  const nextLightbox = useCallback(() => {
+    setLbIndex((prev) => (lbItems.length ? (prev + 1) % lbItems.length : 0));
+  }, [lbItems.length]);
+
+  const openEnquiryPopup = useCallback(() => {
+    setPopupOpen(true);
+  }, []);
+
+  const closeEnquiryPopup = useCallback(() => {
+    setPopupOpen(false);
+    try {
+      sessionStorage.setItem('terra72_popup_closed', 'true');
+    } catch {
+      // Ignore storage failures
+    }
+  }, []);
+
+  // Body scroll lock for overlays
+  useEffect(() => {
+    if (lbOpen || popupOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [lbOpen, popupOpen]);
+
+  // Keyboard navigation for Lightbox & Popup
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (lbOpen) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') prevLightbox();
+        if (e.key === 'ArrowRight') nextLightbox();
+      } else if (popupOpen && e.key === 'Escape') {
+        closeEnquiryPopup();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lbOpen, popupOpen, closeLightbox, prevLightbox, nextLightbox, closeEnquiryPopup]);
+
+  // Lenis smooth scroll + GSAP ScrollTrigger sync + desktop magic cursor
+  useEffect(() => {
+    const lenis = new Lenis({
+      duration: 1.15,
+      smoothWheel: true,
+    });
+
+    lenis.on('scroll', ScrollTrigger.update);
+
+    let rafId = 0;
+    const raf = (time: number) => {
+      lenis.raf(time);
+      rafId = requestAnimationFrame(raf);
+    };
+    rafId = requestAnimationFrame(raf);
+
+    // Desktop magic cursor
+    const ball = document.getElementById('ball');
+    const isDesktop = typeof window !== 'undefined' && window.matchMedia('(pointer: fine)').matches;
+    let onMouseMove: ((e: MouseEvent) => void) | null = null;
+
+    if (ball && isDesktop) {
+      document.body.classList.remove('hidden-ball');
+      onMouseMove = (e: MouseEvent) => {
+        gsap.to(ball, {
+          duration: 0.25,
+          x: e.clientX - 40,
+          y: e.clientY - 40,
+          ease: 'power2.out',
+        });
+      };
+      window.addEventListener('mousemove', onMouseMove, { passive: true });
+    }
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      lenis.destroy();
+      if (onMouseMove) {
+        window.removeEventListener('mousemove', onMouseMove);
+      }
+    };
+  }, []);
+
+  const currentItem = lbItems[lbIndex];
+
+  return (
+    <LightboxContext.Provider value={{ openLightbox, closeLightbox }}>
+      <EnquiryContext.Provider value={{ openEnquiryPopup, closeEnquiryPopup }}>
+        {children}
+
+        {/* Enquiry Popup Modal */}
+        <div
+          id="home-popup-overlay"
+          className={popupOpen ? 'active' : ''}
+          aria-hidden={!popupOpen}
+          role="dialog"
+          aria-label="Terra72 - 3.03 Acres Premium Resort Development"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) closeEnquiryPopup();
+          }}
+        >
+          <div id="home-popup-card">
+            <button
+              type="button"
+              id="home-popup-close"
+              className="popup-close-btn"
+              aria-label="Close Popup"
+              onClick={closeEnquiryPopup}
+            >
+              &times;
+            </button>
+            <div className="popup-banner-img-wrapper">
+              <Link
+                href="/contact.html"
+                title="Terra72 - 3.03 Acres Premium Resort Development"
+                onClick={closeEnquiryPopup}
+              >
+                <Image
+                  src="/images/popup-banner.webp"
+                  alt="Terra72 - Luxury by Nature - 3.03 Acres Premium Resort Development"
+                  width={1080}
+                  height={1350}
+                  sizes="(max-width: 600px) 90vw, 540px"
+                  loading="eager"
+                  style={{ width: '100%', height: 'auto', display: 'block' }}
+                />
+              </Link>
+            </div>
+            <div className="popup-action-bar">
+              <Link
+                href="/contact.html"
+                className="popup-btn popup-btn-primary"
+                onClick={closeEnquiryPopup}
+              >
+                <i className="fa-solid fa-envelope" aria-hidden="true" /> Enquire Now
+              </Link>
+              <Link
+                href="/portfolio.html"
+                className="popup-btn popup-btn-secondary"
+                onClick={closeEnquiryPopup}
+              >
+                <i className="fa-solid fa-layer-group" aria-hidden="true" /> Explore Portfolio
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Lightbox Modal */}
+        <div
+          id="t72-lightbox-modal"
+          className={lbOpen ? 'active' : ''}
+          aria-hidden={!lbOpen}
+          role="dialog"
+          aria-label="Image Lightbox Viewer"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) closeLightbox();
+          }}
+        >
+          <button
+            type="button"
+            className="lightbox-close-btn"
+            id="lightbox-close"
+            aria-label="Close Lightbox"
+            onClick={closeLightbox}
+          >
+            &times;
+          </button>
+          <div className="lightbox-container">
+            {lbItems.length > 1 && (
+              <button
+                type="button"
+                className="lightbox-nav-btn lightbox-prev"
+                id="lightbox-prev"
+                aria-label="Previous Image"
+                onClick={prevLightbox}
+              >
+                &#10094;
+              </button>
+            )}
+            {currentItem && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                className="lightbox-img"
+                id="lightbox-img"
+                src={currentItem.src}
+                alt={currentItem.caption || 'Terra72 Gallery Preview'}
+              />
+            )}
+            {lbItems.length > 1 && (
+              <button
+                type="button"
+                className="lightbox-nav-btn lightbox-next"
+                id="lightbox-next"
+                aria-label="Next Image"
+                onClick={nextLightbox}
+              >
+                &#10095;
+              </button>
+            )}
+          </div>
+          <div className="lightbox-footer">
+            <div className="lightbox-caption" id="lightbox-caption">
+              {currentItem?.caption || ''}
+            </div>
+            <div className="lightbox-counter" id="lightbox-counter">
+              {lbItems.length ? `${lbIndex + 1} / ${lbItems.length}` : ''}
+            </div>
+          </div>
+        </div>
+
+        {/* Magic Cursor & Device Rotate Overlay */}
+        <div id="magic-cursor" aria-hidden="true">
+          <div id="ball">
+            <div id="ball-drag-x" />
+            <div id="ball-drag-y" />
+            <div id="ball-loader" />
+          </div>
+        </div>
+        <div id="rotate-device" aria-hidden="true" />
+      </EnquiryContext.Provider>
+    </LightboxContext.Provider>
+  );
+}

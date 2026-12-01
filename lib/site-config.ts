@@ -1,0 +1,137 @@
+export const SITE_CONFIG = {
+  name: 'Terra72',
+  legalName: 'Terra72 — Architecture · Interiors · PMC',
+  tagline: 'Architecture · Interiors · PMC',
+  url: 'https://terra72.in',
+  email: 'info@terra72.in',
+  phoneDisplay: '+91 93443 38841',
+  phoneHref: 'tel:+919344338841',
+  founder: 'Prasanth Kumar',
+  addressLines: [
+    '#85, 4th Floor, Lotus Tower',
+    'Anna Salai, Guindy',
+    'Chennai - 600032',
+  ],
+  addressSingleLine: '#85, 4th Floor, Lotus Tower, Anna Salai, Guindy, Chennai - 600032',
+  logos: {
+    dark: '/images/moz-logo.webp',
+    light: '/images/moz-logo-white.webp',
+  },
+  navLinks: [
+    { href: '/', label: 'Home', hover: 'Home' },
+    { href: '/about.html', label: 'About Us', hover: 'About Us' },
+    { href: '/services.html', label: 'Services', hover: 'Services' },
+    { href: '/portfolio.html', label: 'Portfolio', hover: 'Portfolio' },
+    { href: '/contact.html', label: 'Contact', hover: 'Contact' },
+  ],
+  socialLinks: [
+    { label: 'LI', name: 'LinkedIn', href: 'https://www.linkedin.com/' },
+    { label: 'YT', name: 'YouTube', href: 'https://www.youtube.com/' },
+    { label: 'FB', name: 'Facebook', href: 'https://www.facebook.com/' },
+    { label: 'IG', name: 'Instagram', href: 'https://www.instagram.com/' },
+  ],
+} as const;
+
+export const HOME_SERVICE_CARDS = [
+  {
+    title: 'Residential Design',
+    image: '/images/projects/residential.webp',
+    alt: 'Residential Design and Architecture Services by Terra72',
+    hoverTitle: 'Residential Design | Terra72 Architecture and Interior Experts',
+    href: '/portfolio.html?filter=residential',
+  },
+  {
+    title: 'Commercial Design',
+    image: '/images/projects/commercial.webp',
+    alt: 'Commercial Design and Architecture Services by Terra72',
+    hoverTitle: 'Commercial Design | Terra72 Architecture and Interior Experts',
+    href: '/portfolio.html?filter=commercial',
+  },
+  {
+    title: 'Institutional Design',
+    image: '/images/projects/gov_school.webp',
+    alt: 'Institutional Design and Architecture Services by Terra72',
+    hoverTitle: 'Institutional Design | Terra72 Architecture and Interior Experts',
+    href: '/portfolio.html?filter=institutional',
+  },
+  {
+    title: 'Urban Planning',
+    image: '/images/projects/urban_planning.webp',
+    alt: 'Urban Planning and Master Planning Services by Terra72',
+    hoverTitle: 'Urban Planning | Terra72 Architecture and Interior Experts',
+    href: '/services.html#architecture',
+  },
+  {
+    title: 'Space Planning',
+    image: '/images/space-planning-architecture-t72.webp',
+    alt: 'Space Planning and Interior Layout Services by Terra72',
+    hoverTitle: 'Space Planning | Terra72 Architecture and Interior Experts',
+    href: '/services.html#interior',
+  },
+  {
+    title: 'Custom Furnishings',
+    image: '/images/custom-furnishings-interiors-t72.webp',
+    alt: 'Custom Furnishings and Bespoke Interior Solutions by Terra72',
+    hoverTitle: 'Custom Furnishings | Terra72 Architecture and Interior Experts',
+    href: '/services.html#interior',
+  },
+  {
+    title: 'Interior Styling & Decor',
+    image: '/images/interior-styling-decor-t72.webp',
+    alt: 'Interior Styling and Decor Services by Terra72',
+    hoverTitle: 'Interior Styling & Decor | Terra72 Architecture and Interior Experts',
+    href: '/portfolio.html?filter=interior',
+  },
+  {
+    title: 'Lighting & Ambient',
+    image: '/images/lighting-ambient-design-t72.webp',
+    alt: 'Lighting and Ambient Design Solutions by Terra72',
+    hoverTitle: 'Lighting & Ambient Design | Terra72 Architecture and Interior Experts',
+    href: '/services.html#interior',
+  },
+] as const;
+
+export const HOME_RESORT_GALLERY = [
+  {
+    src: '/images/resort/RESORT_CABINS_DAY RENDER_VIEW-1_22-05-2026.webp',
+    alt: 'Resort Cabins - Day View',
+    caption: 'Resort Cabins - Day View',
+    title: 'Resort Cabins',
+    subtitle: 'Day View',
+  },
+  {
+    src: '/images/resort/RESORT_CABINS_DAY RENDER_VIEW-3_22-05-2026.webp',
+    alt: 'A-Frame Cabins & Pool',
+    caption: 'A-Frame Cabins & Pool - Day Render',
+    title: 'A-Frame Cabins & Pool',
+    subtitle: 'Pool View',
+  },
+  {
+    src: '/images/resort/RESORT_CABINS_NIGHT RENDER_VIEW-2_22-05-2026.webp',
+    alt: 'Resort Cabins - Twilight Glow',
+    caption: 'Resort Cabins - Twilight Glow',
+    title: 'Resort Cabins',
+    subtitle: 'Twilight Glow',
+  },
+  {
+    src: '/images/resort/RESORT_BANQUET HALL_DAY RENDER_VIEW-1_28-05-2026.webp',
+    alt: 'Grand Banquet Hall - Day View',
+    caption: 'Grand Banquet Hall - Day View',
+    title: 'Grand Banquet Hall',
+    subtitle: 'Day Render',
+  },
+  {
+    src: '/images/resort/RESORT_BANQUET HALL_NIGHT RENDER_VIEW-1_28-05-2026.webp',
+    alt: 'Banquet Hall - Night Illumination',
+    caption: 'Banquet Hall - Night Illumination',
+    title: 'Banquet Hall',
+    subtitle: 'Night View',
+  },
+  {
+    src: '/images/resort/RESORT_CONVENTIONAL HALL_DAY RENDER_VIEW-1_26-05-2026.webp',
+    alt: 'Conventional Hall - Day View',
+    caption: 'Conventional Hall - Day View',
+    title: 'Conventional Hall',
+    subtitle: 'Day View',
+  },
+] as const;
