@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { OverlappingServicesShowcase } from '@/components/portfolio/OverlappingServicesShowcase';
@@ -7,6 +8,7 @@ import { AutoPopupTrigger } from '@/components/common/AutoPopupTrigger';
 import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
 import { buildPageMetadata } from '@/lib/seo';
+import { HOME_SERVICE_CARDS } from '@/lib/site-config';
 
 export const metadata = buildPageMetadata({
   title: 'Terra72 – Architecture · Interiors · PMC',
@@ -45,6 +47,31 @@ export default function HomePage() {
                     design rigour and accountability.
                   </span>
                 </span>
+              </div>
+            </div>
+            <div className="flip-hero-wrapper hide-ball" aria-hidden="true">
+              <div className="flip-hero-inner">
+                <div className="flip-element flip-created flip-element-init">
+                  <div
+                    className="item-media-wrapper"
+                    style={{
+                      position: 'relative',
+                      width: '100%',
+                      height: '100%',
+                      borderRadius: 4,
+                      overflow: 'hidden',
+                    }}
+                  >
+                    <Image
+                      src={HOME_SERVICE_CARDS[0].image}
+                      alt=""
+                      fill
+                      priority
+                      sizes="120px"
+                      style={{ objectFit: 'cover' }}
+                    />
+                  </div>
+                </div>
               </div>
             </div>
           </div>

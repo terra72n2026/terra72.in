@@ -28,8 +28,121 @@ body {
   background-color: #0c0c0c;
 }
 
+/* Prevent theme opacity-0 / zero-height locks when React manages lifecycle */
+#main-page-content {
+  opacity: 1 !important;
+}
+
+#hero-footer {
+  opacity: 1;
+  transform: none;
+}
+
+#hero-media-wrapper {
+  opacity: 1 !important;
+  height: 75vh !important;
+  min-height: 460px !important;
+}
+
+.one_full {
+  display: block !important;
+  width: 100% !important;
+}
+
+.overlapping-slide .item-caption .item-title {
+  overflow: visible !important;
+  line-height: 1.15 !important;
+}
+
 .secondary-font {
   font-family: var(--font-roboto-mono), 'Roboto Mono', monospace;
+}
+
+/* Header fixes: scrolled white logo visibility + light-content logo + desktop nav centering */
+#clapat-header .black-logo {
+  display: block !important;
+  opacity: 1 !important;
+}
+
+#clapat-header .white-logo {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+.light-content #clapat-header .black-logo,
+#clapat-header.scrolled .black-logo {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+.light-content #clapat-header .white-logo,
+#clapat-header.scrolled .white-logo {
+  display: block !important;
+  opacity: 1 !important;
+}
+
+#clapat-header #clapat-logo img {
+  height: 68px !important;
+  width: auto !important;
+}
+
+@media all and (min-width: 1025px) {
+  .moz .classic-menu #clapat-nav-wrapper {
+    display: flex !important;
+    align-items: center !important;
+    height: 100%;
+  }
+
+  .moz .classic-menu #clapat-nav-wrapper .nav-height {
+    display: flex;
+    align-items: center;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  #clapat-header #clapat-logo img {
+    height: 46px !important;
+  }
+
+  #burger-button.burger-lines {
+    right: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    color: #000;
+    pointer-events: auto !important;
+  }
+
+  #burger-button .parallax-wrap {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px;
+    height: 36px;
+  }
+
+  .light-content #burger-button.burger-lines,
+  #clapat-header.scrolled #burger-button.burger-lines {
+    color: #fff;
+  }
+
+  #hero-caption {
+    padding-top: 108px !important;
+    padding-bottom: 32px !important;
+  }
+
+  .hero-title {
+    line-height: 1.18 !important;
+  }
+
+  .hero-title > span {
+    margin: 0 !important;
+  }
+
+  .hero-footer-right span {
+    font-size: clamp(13px, 3.6vw, 18px) !important;
+    white-space: normal !important;
+    text-align: right;
+  }
 }
 
 /* Header scrolled state */

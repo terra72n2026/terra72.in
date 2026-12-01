@@ -3,6 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -43,6 +44,7 @@ export function useEnquiryPopup() {
 }
 
 export function SiteProviders({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
   // Lightbox state
   const [lbItems, setLbItems] = useState<LightboxItem[]>([]);
   const [lbIndex, setLbIndex] = useState(0);
@@ -126,14 +128,20 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
     };
     rafId = requestAnimationFrame(raf);
 
-    // Desktop magic cursor
+    // Desktop magic cursor — keep hidden-ball until first pointer move
     const ball = document.getElementById('ball');
     const isDesktop = typeof window !== 'undefined' && window.matchMedia('(pointer: fine)').matches;
     let onMouseMove: ((e: MouseEvent) => void) | null = null;
+    let cursorActivated = false;
 
     if (ball && isDesktop) {
-      document.body.classList.remove('hidden-ball');
       onMouseMove = (e: MouseEvent) => {
+        if (!cursorActivated) {
+          cursorActivated = true;
+          document.body.classList.remove('hidden-ball');
+          gsap.set(ball, { x: e.clientX - 40, y: e.clientY - 40 });
+          return;
+        }
         gsap.to(ball, {
           duration: 0.25,
           x: e.clientX - 40,
@@ -152,6 +160,98 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
       }
     };
   }, []);
+
+  // Route-scoped scroll reveal animations (.has-fill, .has-mask, .animated-line, .flip-hero-inner)
+  useEffect(() => {
+    let ctx: gsap.Context | null = null;
+    const timer = window.setTimeout(() => {
+      ctx = gsap.context(() => {
+        // Text fill reveal on scroll (.has-fill — Our Mission & About heading)
+        document.querySelectorAll<HTMLElement>('.has-fill').forEach((el) => {
+          const baseColor = getComputedStyle(el).color || 'rgb(0, 0, 0)';
+          const rgbaColor = baseColor.startsWith('rgb(')
+            ? baseColor.replace('rgb(', 'rgba(').replace(')', ', 0.14)')
+            : baseColor;
+          gsap.fromTo(
+            el,
+            {
+              webkitTextFillColor: rgbaColor,
+              backgroundClip: 'text',
+              webkitBackgroundClip: 'text',
+              backgroundRepeat: 'no-repeat',
+              backgroundImage: `linear-gradient(${baseColor}, ${baseColor})`,
+              backgroundSize: '0% 100%',
+            },
+            {
+              backgroundSize: '100% 100%',
+              ease: 'none',
+              scrollTrigger: {
+                trigger: el,
+                start: 'top 85%',
+                end: 'bottom 50%',
+                scrub: 1.2,
+                invalidateOnRefresh: true,
+              },
+            }
+          );
+        });
+
+        // Masked list items reveal (.has-mask)
+        document.querySelectorAll<HTMLElement>('.has-mask').forEach((el, idx) => {
+          gsap.fromTo(
+            el,
+            { opacity: 0.18, y: 18 },
+            {
+              opacity: 1,
+              y: 0,
+              duration: 0.55,
+              delay: (idx % 6) * 0.04,
+              ease: 'power2.out',
+              scrollTrigger: {
+                trigger: el,
+                start: 'top 92%',
+                once: true,
+              },
+            }
+          );
+        });
+
+        // Animated horizontal divider lines
+        document.querySelectorAll<HTMLElement>('hr.animated-line').forEach((hr) => {
+          ScrollTrigger.create({
+            trigger: hr,
+            start: 'top 92%',
+            once: true,
+            onEnter: () => hr.classList.add('animated'),
+          });
+        });
+
+        // Hero left thumbnail subtle parallax transition toward #projects
+        const flipHeroInner = document.querySelector<HTMLElement>('.flip-hero-inner');
+        const heroCaption = document.getElementById('hero-caption');
+        if (flipHeroInner && heroCaption) {
+          gsap.to(flipHeroInner, {
+            scale: 2.2,
+            opacity: 0,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: heroCaption,
+              start: 'top top',
+              end: 'bottom 45%',
+              scrub: true,
+            },
+          });
+        }
+      });
+
+      ScrollTrigger.refresh();
+    }, 80);
+
+    return () => {
+      window.clearTimeout(timer);
+      ctx?.revert();
+    };
+  }, [pathname]);
 
   const currentItem = lbItems[lbIndex];
 

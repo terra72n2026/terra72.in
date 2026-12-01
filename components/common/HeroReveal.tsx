@@ -11,8 +11,10 @@ export function HeroReveal({ children, className = '' }: { children: React.React
     if (!el) return;
 
     const ctx = gsap.context(() => {
+      const heroContainer = el.closest('#hero') || el.parentElement;
       const titleSpans = el.querySelectorAll('.hero-title .word-wrapper span');
       const subSpans = el.querySelectorAll('.hero-subtitle .word-wrapper span');
+      const heroFooter = heroContainer?.querySelector('#hero-footer');
 
       if (titleSpans.length) {
         gsap.fromTo(
@@ -28,13 +30,23 @@ export function HeroReveal({ children, className = '' }: { children: React.React
           { y: 0, opacity: 1, duration: 0.8, delay: 0.2, stagger: 0.08, ease: 'power2.out' }
         );
       }
+      if (heroFooter) {
+        if (heroFooter.classList.contains('has-border')) {
+          heroFooter.classList.add('visible');
+        }
+        gsap.fromTo(
+          heroFooter,
+          { y: 15, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.7, delay: 0.25, ease: 'sine.out' }
+        );
+      }
     }, ref);
 
     return () => ctx.revert();
   }, []);
 
   return (
-    <div ref={ref} className={className}>
+    <div ref={ref} style={{ display: 'contents' }} className={className}>
       {children}
     </div>
   );

@@ -65,6 +65,7 @@ export function HomeResortGallery() {
         <div
           style={{
             display: 'grid',
+            width: '100%',
             gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
             gap: 20,
           }}

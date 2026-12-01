@@ -39,7 +39,7 @@ export default function RootLayout({
 
   return (
     <html lang="en" className={`${inter.variable} ${robotoMono.variable}`}>
-      <body className="hero-below-caption moz" data-primary-color="#fa821d">
+      <body className="hidden-ball hero-below-caption moz" data-primary-color="#fa821d">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
