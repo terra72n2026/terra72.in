@@ -9,6 +9,8 @@ import { AutoPopupTrigger } from '@/components/common/AutoPopupTrigger';
 import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
 import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
+import { InsightsSection } from '@/components/insights/InsightsSection';
+import { getLatestInsights } from '@/lib/insights';
 import { buildPageMetadata, getWebPageJsonLd } from '@/lib/seo';
 import { HOME_SERVICE_CARDS, SITE_CONFIG } from '@/lib/site-config';
 
@@ -238,6 +240,8 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        <InsightsSection articles={getLatestInsights(4)} />
 
         <FaqSection eyebrow="STUDIO FAQS" heading="Terra72 Chennai — Frequently Asked Questions" faqs={HOME_FAQS} />
 

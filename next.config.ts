@@ -62,6 +62,31 @@ const nextConfig: NextConfig = {
         destination: '/turnkey-architecture-pmc-chennai.html',
         permanent: true,
       },
+      {
+        source: '/insights',
+        destination: '/insights.html',
+        permanent: true,
+      },
+      {
+        source: '/insights/choosing-architecture-firm-chennai',
+        destination: '/insights/choosing-architecture-firm-chennai.html',
+        permanent: true,
+      },
+      {
+        source: '/insights/modern-interior-design-chennai',
+        destination: '/insights/modern-interior-design-chennai.html',
+        permanent: true,
+      },
+      {
+        source: '/insights/climate-responsive-homes',
+        destination: '/insights/climate-responsive-homes.html',
+        permanent: true,
+      },
+      {
+        source: '/insights/architecture-pmc-turnkey-execution',
+        destination: '/insights/architecture-pmc-turnkey-execution.html',
+        permanent: true,
+      },
     ];
   },
   async headers() {

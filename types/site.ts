@@ -43,3 +43,40 @@ export interface ServiceItem {
   imageTitle: string;
   bullets: string[];
 }
+
+export interface InsightSubheading {
+  title: string;
+  text: string;
+}
+
+export interface InsightSectionBlock {
+  heading: string;
+  paragraphs: string[];
+  subheadings?: InsightSubheading[];
+  bullets?: string[];
+}
+
+export interface InsightLinkRef {
+  href: string;
+  label: string;
+}
+
+export interface InsightArticle {
+  slug: string; // e.g. "choosing-architecture-firm-chennai.html"
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  category: string;
+  primaryKeyword: string;
+  keywords: string[];
+  excerpt: string;
+  featuredImage: string;
+  featuredImageAlt: string;
+  publishedAt: string; // ISO date YYYY-MM-DD
+  publishedDisplay: string;
+  readingTime: string;
+  introSummary: string;
+  sections: InsightSectionBlock[];
+  referencedProjectSlugs: string[];
+  serviceLinks: InsightLinkRef[];
+}

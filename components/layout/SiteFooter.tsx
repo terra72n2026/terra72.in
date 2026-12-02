@@ -49,6 +49,7 @@ export function SiteFooter() {
           <Link href="/interior-designers-chennai.html">Interiors</Link>
           <Link href="/commercial-interior-design-chennai.html">Commercial</Link>
           <Link href="/turnkey-architecture-pmc-chennai.html">Turnkey &amp; PMC</Link>
+          <Link href="/insights.html">Insights</Link>
           <Link href="/contact.html">Contact</Link>
         </nav>
       </div>

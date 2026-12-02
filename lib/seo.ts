@@ -242,3 +242,52 @@ export function getBreadcrumbJsonLd(items: Array<{ name: string; path: string }>
     })),
   };
 }
+
+export function getBlogPostingJsonLd({
+  path,
+  headline,
+  description,
+  image,
+  datePublished,
+  category,
+  keywords,
+}: {
+  path: string;
+  headline: string;
+  description: string;
+  image: string;
+  datePublished: string;
+  category: string;
+  keywords: string[];
+}) {
+  const url = buildCanonicalUrl(path);
+  const imageUrl = image.startsWith('http') ? image : `${SITE_CONFIG.url}${image}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    headline,
+    description,
+    image: {
+      '@type': 'ImageObject',
+      url: imageUrl,
+    },
+    datePublished,
+    dateModified: datePublished,
+    articleSection: category,
+    keywords: keywords.join(', '),
+    mainEntityOfPage: {
+      '@id': `${url}#webpage`,
+    },
+    isPartOf: {
+      '@id': WEBSITE_ID,
+    },
+    author: {
+      '@id': ORG_ID,
+    },
+    publisher: {
+      '@id': ORG_ID,
+    },
+    inLanguage: 'en-IN',
+  };
+}

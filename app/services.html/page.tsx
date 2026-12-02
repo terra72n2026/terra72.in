@@ -163,6 +163,15 @@ export default function ServicesPage() {
                 <Link href="/portfolio.html" className="t72-archive-pill">
                   View Full Portfolio &rarr;
                 </Link>
+                <Link href="/insights.html" className="t72-archive-pill">
+                  Insights &amp; Guides &rarr;
+                </Link>
+                <Link href="/insights/choosing-architecture-firm-chennai.html" className="t72-archive-pill">
+                  Guide: Choosing Architects in Chennai &rarr;
+                </Link>
+                <Link href="/insights/architecture-pmc-turnkey-execution.html" className="t72-archive-pill">
+                  Guide: Architecture, PMC &amp; Turnkey Process &rarr;
+                </Link>
               </div>
             </div>
           </section>

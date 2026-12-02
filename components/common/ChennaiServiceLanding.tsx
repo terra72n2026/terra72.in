@@ -5,6 +5,7 @@ import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
 import { getBreadcrumbJsonLd, getServiceJsonLd, getWebPageJsonLd } from '@/lib/seo';
+import { getInsightBySlug } from '@/lib/insights';
 import { SITE_CONFIG } from '@/lib/site-config';
 import type { ProjectRecord } from '@/types/site';
 
@@ -77,6 +78,29 @@ export function ChennaiServiceLanding({
   });
 
   const otherLandings = SITE_CONFIG.serviceLandingLinks.filter((item) => item.href !== path);
+
+  const LANDING_INSIGHTS_MAP: Record<string, string[]> = {
+    '/residential-architects-chennai.html': [
+      'choosing-architecture-firm-chennai.html',
+      'climate-responsive-homes.html',
+    ],
+    '/interior-designers-chennai.html': [
+      'modern-interior-design-chennai.html',
+      'architecture-pmc-turnkey-execution.html',
+    ],
+    '/commercial-interior-design-chennai.html': [
+      'choosing-architecture-firm-chennai.html',
+      'architecture-pmc-turnkey-execution.html',
+    ],
+    '/turnkey-architecture-pmc-chennai.html': [
+      'architecture-pmc-turnkey-execution.html',
+      'choosing-architecture-firm-chennai.html',
+    ],
+  };
+
+  const relatedArticles = (LANDING_INSIGHTS_MAP[path] || [])
+    .map((slug) => getInsightBySlug(slug))
+    .filter((a): a is NonNullable<typeof a> => Boolean(a));
 
   return (
     <PageShell theme="dark-content" bgColor="#f4f4f4">
@@ -259,6 +283,14 @@ export function ChennaiServiceLanding({
             <Link href="/about.html" className="t72-archive-pill">
               About Our Guindy Studio
             </Link>
+            <Link href="/insights.html" className="t72-archive-pill">
+              Terra72 Insights
+            </Link>
+            {relatedArticles.map((art) => (
+              <Link key={art.slug} href={`/insights/${art.slug}`} className="t72-archive-pill">
+                Guide: {art.title}
+              </Link>
+            ))}
           </div>
         </div>
       </section>

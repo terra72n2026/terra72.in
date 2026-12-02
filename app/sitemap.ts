@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { INSIGHTS_ARTICLES } from '@/lib/insights';
 import { PROJECTS } from '@/lib/projects';
 import { SITE_CONFIG } from '@/lib/site-config';
 
@@ -49,7 +50,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.6,
     },
+    {
+      url: `${baseUrl}/insights.html`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
   ];
+
+  const insightPages: MetadataRoute.Sitemap = INSIGHTS_ARTICLES.map((article) => ({
+    url: `${baseUrl}/insights/${article.slug}`,
+    lastModified: new Date(article.publishedAt),
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
 
   const projectPages: MetadataRoute.Sitemap = PROJECTS.map((project) => ({
     url: `${baseUrl}/${project.slug}`,
@@ -58,5 +72,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...corePages, ...projectPages];
+  return [...corePages, ...insightPages, ...projectPages];
 }
