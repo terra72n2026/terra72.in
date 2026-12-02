@@ -1,30 +1,81 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { ImageTrailSection } from '@/components/common/ImageTrailSection';
+import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
 import { CORE_SERVICES, SERVICE_TRAIL_IMAGES } from '@/lib/services';
-import { buildPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
+import { buildPageMetadata, getBreadcrumbJsonLd, getServiceJsonLd, getWebPageJsonLd } from '@/lib/seo';
+import { SITE_CONFIG } from '@/lib/site-config';
 
 export const metadata = buildPageMetadata({
-  title: 'Services — Architecture, Interiors, PMC & Visualization',
+  title: 'Architecture, Interior Design & PMC Services in Chennai | Terra72',
   description:
-    'Explore Terra72 integrated services: Architectural Design & Planning, Interior Design & Execution, Project Management Consultancy (PMC), GFC Documentation & BIM, and 3D Visualization.',
+    'Explore Terra72 integrated services in Chennai: Architectural Design & Planning, Interior Design & Execution, Project Management Consultancy (PMC), GFC Documentation & BIM, and 3D Visualization.',
   path: '/services.html',
   image: '/images/service1.webp',
+  keywords: [
+    'Architecture and interior design company in Chennai',
+    'Terra72 Architecture',
+    'Turnkey interior design Chennai',
+    'PMC Chennai',
+    'Construction documentation BIM Chennai',
+  ],
 });
+
+const SERVICES_FAQS: FaqItem[] = [
+  {
+    question: 'Does Terra72 provide standalone architecture, interior design, or turnkey execution?',
+    answer:
+      'Yes. Clients can engage Terra72 for architectural design and statutory drawings alone, interior design and turnkey fit-out execution, or full Project Management Consultancy (PMC) from feasibility through handover.',
+  },
+  {
+    question: 'What is included in Terra72 Construction Documentation & BIM?',
+    answer:
+      'Our documentation scope includes Good For Construction (GFC) plans, sections, elevations, enlarged node details, door/window and finish schedules, MEP coordination and RCPs, BIM models (LOD 300/350), Navisworks clash detection, quantity take-offs (BOQ), and as-built handover sets.',
+  },
+  {
+    question: 'How does PMC control project timelines and budgets in Chennai?',
+    answer:
+      'Terra72 governs schedules using MSP/Primavera tracking, detailed BOQ cost benchmarks, structured vendor tendering, regular quality and safety audits, and multi-trade coordination on site.',
+  },
+];
 
 export default function ServicesPage() {
   const breadcrumb = getBreadcrumbJsonLd([
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services.html' },
   ]);
+  const webPage = getWebPageJsonLd({
+    type: 'WebPage',
+    path: '/services.html',
+    title: 'Architecture, Interior Design & PMC Services in Chennai | Terra72',
+    description:
+      'Integrated Architectural Design, Interior Execution, PMC, GFC/BIM Documentation, and 3D Visualization services from Guindy, Chennai.',
+    image: '/images/service1.webp',
+  });
+  const serviceSchema = getServiceJsonLd({
+    name: 'Integrated Architecture, Interiors & PMC in Chennai',
+    serviceType: 'Architecture, Interior Design, and Project Management Consultancy',
+    path: '/services.html',
+    description:
+      'Concept-to-handover architectural planning, interior execution, PMC governance, GFC documentation, and 3D visualization in Chennai and across India.',
+  });
 
   return (
     <PageShell theme="dark-content" bgColor="#f4f4f4">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPage) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
 
       <div id="main-content">
@@ -95,8 +146,13 @@ export default function ServicesPage() {
               data-bg-color="#f4f4f4"
             >
               <div className="two_fourth col_align_start">
-                <h2 className="big-title no-margins">{service.number}</h2>
-                <h5>{service.title}</h5>
+                <p className="t72-service-badge secondary-font">{service.number}</p>
+                <h2
+                  className="big-title no-margins"
+                  style={{ fontSize: 'clamp(28px, 3vw, 42px)', marginBottom: 14 }}
+                >
+                  {service.title}
+                </h2>
 
                 <figure className="service-media">
                   <Image
@@ -132,6 +188,35 @@ export default function ServicesPage() {
               </div>
             </div>
           ))}
+
+          {/* Specialist Chennai Service Hubs */}
+          <section className="t72-seo-section" aria-label="Chennai Service Landing Pages">
+            <div className="t72-seo-container">
+              <div className="t72-seo-head">
+                <p className="t72-seo-eyebrow secondary-font">CHENNAI SPECIALIST PRACTICES</p>
+                <h2 className="t72-seo-h2">Dedicated Architecture &amp; Interior Solutions in Chennai</h2>
+                <p className="t72-seo-lead">
+                  Explore detailed deliverables, completed Chennai project references, and budgeting
+                  guidance across each core practice area.
+                </p>
+              </div>
+              <div className="t72-archive-strip">
+                {SITE_CONFIG.serviceLandingLinks.map((item) => (
+                  <Link key={item.href} href={item.href} className="t72-archive-pill">
+                    {item.label} &rarr;
+                  </Link>
+                ))}
+                <Link href="/tcalc.html" className="t72-archive-pill">
+                  Interactive Cost Estimator &rarr;
+                </Link>
+                <Link href="/portfolio.html" className="t72-archive-pill">
+                  View Full Portfolio &rarr;
+                </Link>
+              </div>
+            </div>
+          </section>
+
+          <FaqSection eyebrow="SERVICE FAQS" heading="Architecture, Interiors & PMC FAQs" faqs={SERVICES_FAQS} />
 
           {/* Divider */}
           <div className="content-row full dark-section change-header-color" data-bgcolor="#0c0c0c">

@@ -4,8 +4,8 @@ export const PROJECTS: ProjectRecord[] = [
   {
     "slug": "alex.html",
     "title": "Alex - Hotel",
-    "location": "Interior - Tiruvannamalai",
-    "metaRight": "Year: 2015 Built-up: 150 sq ft",
+    "location": "Tiruvannamalai, Tamil Nadu",
+    "metaRight": "Year: 2015 \u00b7 Built-up: 150 sq ft",
     "category": "interior",
     "heroImage": "/images/alex/01.webp",
     "galleryImages": [
@@ -19,7 +19,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/alex/09.webp",
       "/images/alex/10.webp"
     ],
-    "description": "Alex - Hotel \u2014 Interior project in Interior - Tiruvannamalai (Year: 2015 Built-up: 150 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Alex - Hotel: Interior Design in Tiruvannamalai, Tamil Nadu (Year: 2015 \u00b7 Built-up: 150 sq ft, 9 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -27,13 +27,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Alex - Hotel \u2014 Tiruvannamalai, Tamil Nadu | Interior Design by Terra72"
   },
   {
     "slug": "andrew_farmhouse.html",
-    "title": "Andrew - Farm House",
-    "location": "Uthukottai",
-    "metaRight": "Year: 2025 Built-up:3100 sq ft",
+    "title": "Andrew Farm House",
+    "location": "Uthukottai, Tamil Nadu",
+    "metaRight": "Year: 2025 \u00b7 Built-up: 3100 sq ft",
     "category": "residential",
     "heroImage": "/images/farm_house/2.webp",
     "galleryImages": [
@@ -46,7 +47,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/farm_house/7.webp",
       "/images/farm_house/8.webp"
     ],
-    "description": "Andrew - Farm House \u2014 Residential project in Uthukottai (Year: 2025 Built-up:3100 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Andrew Farm House: Residential Architecture in Uthukottai, Tamil Nadu (Year: 2025 \u00b7 Built-up: 3100 sq ft, 8 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -54,12 +55,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Andrew Farm House \u2014 Uthukottai, Tamil Nadu | Residential Architecture by Terra72"
   },
   {
     "slug": "andrew_residency.html",
-    "title": "Andrew - Farm House",
-    "location": "Andrew - Farm House",
+    "title": "Andrew Farm House (Gallery Edition)",
+    "location": "Uthukottai",
     "metaRight": "Year: 2025 \u00b7 Built-up: 3100 sq ft",
     "category": "residential",
     "heroImage": "/images/01hero.webp",
@@ -70,7 +72,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/06.webp",
       "/images/07.webp"
     ],
-    "description": "Andrew - Farm House \u2014 Residential project in Andrew - Farm House (Year: 2025 \u00b7 Built-up: 3100 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Andrew Farm House (Gallery Edition): Residential Architecture in Uthukottai (Year: 2025 \u00b7 Built-up: 3100 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -78,13 +80,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Andrew Farm House (Gallery Edition) \u2014 Uthukottai | Residential Architecture by Terra72"
   },
   {
     "slug": "anganvadi.html",
     "title": "Anganvadi",
-    "location": "Institutional - Peramanur",
-    "metaRight": "Year: 2025 Built-up:1000 sqft",
+    "location": "Peramanur, Tamil Nadu",
+    "metaRight": "Year: 2025 \u00b7 Built-up: 1000 sqft",
     "category": "institutional",
     "heroImage": "/images/anganvadi/1.webp",
     "galleryImages": [
@@ -92,7 +95,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/anganvadi/2.webp",
       "/images/anganvadi/3.webp"
     ],
-    "description": "Anganvadi \u2014 Institutional project in Institutional - Peramanur (Year: 2025 Built-up:1000 sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Anganvadi: Institutional Architecture in Peramanur, Tamil Nadu (Year: 2025 \u00b7 Built-up: 1000 sqft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -100,13 +103,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Anganvadi \u2014 Peramanur, Tamil Nadu | Institutional Architecture by Terra72"
   },
   {
     "slug": "annadurai_residency.html",
     "title": "Annadurai Residence",
-    "location": "Annadurai Residence - Uthukottai",
-    "metaRight": "Year: 2023 Built-up:4500 sqft",
+    "location": "Uthukottai, Tamil Nadu",
+    "metaRight": "Year: 2023 \u00b7 Built-up: 4500 sqft",
     "category": "residential",
     "heroImage": "/images/annadurai_residency/02.webp",
     "galleryImages": [
@@ -122,7 +126,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/annadurai_residency/11.webp",
       "/images/annadurai_residency/12.webp"
     ],
-    "description": "Annadurai Residence \u2014 Residential project in Annadurai Residence - Uthukottai (Year: 2023 Built-up:4500 sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Annadurai Residence: Residential Architecture in Uthukottai, Tamil Nadu (Year: 2023 \u00b7 Built-up: 4500 sqft, 11 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -130,12 +134,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Annadurai Residence \u2014 Uthukottai, Tamil Nadu | Residential Architecture by Terra72"
   },
   {
     "slug": "arun.html",
     "title": "Arun Interior",
-    "location": "Arun Interior - Iyyapanthangal",
+    "location": "Iyyappanthangal, Chennai",
     "metaRight": "Year: 2019 \u00b7 Built-up: 1300 sq ft",
     "category": "interior",
     "heroImage": "/images/arun/03.webp",
@@ -148,7 +153,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/arun/06.webp",
       "/images/arun/07.webp"
     ],
-    "description": "Arun Interior \u2014 Interior project in Arun Interior - Iyyapanthangal (Year: 2019 \u00b7 Built-up: 1300 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Arun Interior: Interior Design in Iyyappanthangal, Chennai (Year: 2019 \u00b7 Built-up: 1300 sq ft, 7 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -156,13 +161,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Arun Interior \u2014 Iyyappanthangal, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "behgam_restaurant.html",
     "title": "Behgam Restaurant",
-    "location": "Samayapuram",
-    "metaRight": "Year: 2020 Built-up:5000 sq ft",
+    "location": "Samayapuram, Tamil Nadu",
+    "metaRight": "Year: 2020 \u00b7 Built-up: 5000 sq ft",
     "category": "commercial",
     "heroImage": "/images/behgam_restaurant/1.webp",
     "galleryImages": [
@@ -178,7 +184,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/behgam_restaurant/10.webp",
       "/images/behgam_restaurant/11.webp"
     ],
-    "description": "Behgam Restaurant \u2014 Commercial project in Samayapuram (Year: 2020 Built-up:5000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Behgam Restaurant: Commercial Design in Samayapuram, Tamil Nadu (Year: 2020 \u00b7 Built-up: 5000 sq ft, 11 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -186,20 +192,21 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Behgam Restaurant \u2014 Samayapuram, Tamil Nadu | Commercial Design by Terra72"
   },
   {
     "slug": "club_house_nolambur.html",
     "title": "VGN Club House",
-    "location": "Club House \u00b7 Nolambur",
-    "metaRight": "Year: 2017 Built-up: 9000 sq ft",
+    "location": "Nolambur, Chennai",
+    "metaRight": "Year: 2017 \u00b7 Built-up: 9000 sq ft",
     "category": "residential",
     "heroImage": "/images/club-house-nolambur/VGN-nolambur-club-house.webp",
     "galleryImages": [
       "/images/club-house-nolambur/VGN-nolambur-club-house.webp",
       "/images/club-house-nolambur/VGN-nolambur-club-house2.webp"
     ],
-    "description": "VGN Club House \u2014 Residential project in Club House \u00b7 Nolambur (Year: 2017 Built-up: 9000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VGN Club House: Residential Architecture in Nolambur, Chennai (Year: 2017 \u00b7 Built-up: 9000 sq ft, 2 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -207,13 +214,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VGN Club House \u2014 Nolambur, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "dalmia_corporate_office_egmore.html",
     "title": "Dalmia Corporate Office",
-    "location": "Interior - Egmore",
-    "metaRight": "Year: 2015 Built-up: 1100 sq ft",
+    "location": "Egmore, Chennai",
+    "metaRight": "Year: 2015 \u00b7 Built-up: 1100 sq ft",
     "category": "interior",
     "heroImage": "/images/dalmia/01.webp",
     "galleryImages": [
@@ -225,7 +233,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/dalmia/04.webp",
       "/images/dalmia/01.webp"
     ],
-    "description": "Dalmia Corporate Office \u2014 Interior project in Interior - Egmore (Year: 2015 Built-up: 1100 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Dalmia Corporate Office: Interior Design in Egmore, Chennai (Year: 2015 \u00b7 Built-up: 1100 sq ft, 7 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -233,13 +241,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Dalmia Corporate Office \u2014 Egmore, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "frisk_sports_centre.html",
     "title": "Frisk Sports Centre",
-    "location": "Rapuram",
-    "metaRight": "Year: 2019 Built-up:7000 sq ft",
+    "location": "Rapuram, Tamil Nadu",
+    "metaRight": "Year: 2019 \u00b7 Built-up: 7000 sq ft",
     "category": "commercial",
     "heroImage": "/images/frisk/01.webp",
     "galleryImages": [
@@ -249,7 +258,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/frisk/04.webp",
       "/images/frisk/05.webp"
     ],
-    "description": "Frisk Sports Centre \u2014 Commercial project in Rapuram (Year: 2019 Built-up:7000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Frisk Sports Centre: Commercial Design in Rapuram, Tamil Nadu (Year: 2019 \u00b7 Built-up: 7000 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -257,13 +266,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Frisk Sports Centre \u2014 Rapuram, Tamil Nadu | Commercial Design by Terra72"
   },
   {
     "slug": "ganesh_interior.html",
     "title": "Ganesh Interior",
-    "location": "Interior - Australia",
-    "metaRight": "Year: 2025 Built-up: 600 sq ft",
+    "location": "Australia",
+    "metaRight": "Year: 2025 \u00b7 Built-up: 600 sq ft",
     "category": "interior",
     "heroImage": "/images/ganesh-interior/1.webp",
     "galleryImages": [
@@ -274,7 +284,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/ganesh-interior/5.webp",
       "/images/ganesh-interior/6.webp"
     ],
-    "description": "Ganesh Interior \u2014 Interior project in Interior - Australia (Year: 2025 Built-up: 600 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Ganesh Interior: Interior Design in Australia (Year: 2025 \u00b7 Built-up: 600 sq ft, 6 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -282,13 +292,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Ganesh Interior \u2014 Australia | Interior Design by Terra72"
   },
   {
     "slug": "ganesh_residence.html",
     "title": "Ganesh Residence",
-    "location": "Keelkatalai",
-    "metaRight": "Year: 2019 Built-up:3000 sq ft",
+    "location": "Keelkattalai, Chennai",
+    "metaRight": "Year: 2019 \u00b7 Built-up: 3000 sq ft",
     "category": "residential",
     "heroImage": "/images/vexo.webp",
     "galleryImages": [
@@ -298,7 +309,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/06.webp",
       "/images/07.webp"
     ],
-    "description": "Ganesh Residence \u2014 Residential project in Keelkatalai (Year: 2019 Built-up:3000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Ganesh Residence: Residential Architecture in Keelkattalai, Chennai (Year: 2019 \u00b7 Built-up: 3000 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -306,13 +317,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Ganesh Residence \u2014 Keelkattalai, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "indu.html",
     "title": "Indu Interior",
-    "location": "Interior - Chromepet",
-    "metaRight": "Year: 2019 Built-up: 1500 sq ft",
+    "location": "Chromepet, Chennai",
+    "metaRight": "Year: 2019 \u00b7 Built-up: 1500 sq ft",
     "category": "interior",
     "heroImage": "/images/indu/02.webp",
     "galleryImages": [
@@ -320,7 +332,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/indu/02.webp",
       "/images/indu/03.webp"
     ],
-    "description": "Indu Interior \u2014 Interior project in Interior - Chromepet (Year: 2019 Built-up: 1500 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Indu Interior: Interior Design in Chromepet, Chennai (Year: 2019 \u00b7 Built-up: 1500 sq ft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -328,13 +340,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Indu Interior \u2014 Chromepet, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "jeya_residency.html",
     "title": "Jeya Residence",
-    "location": "Jeya Residence - Kundrathur",
-    "metaRight": "Year: 2024 Built-up:1800 Sq ft",
+    "location": "Kundrathur, Chennai",
+    "metaRight": "Year: 2024 \u00b7 Built-up: 1800 sq ft",
     "category": "residential",
     "heroImage": "/images/arun/03.webp",
     "galleryImages": [
@@ -346,7 +359,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/arun/06.webp",
       "/images/arun/07.webp"
     ],
-    "description": "Jeya Residence \u2014 Residential project in Jeya Residence - Kundrathur (Year: 2024 Built-up:1800 Sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Jeya Residence: Residential Architecture in Kundrathur, Chennai (Year: 2024 \u00b7 Built-up: 1800 sq ft, 7 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -354,12 +367,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Jeya Residence \u2014 Kundrathur, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "mahesh_residence.html",
-    "title": "Mahesh residence",
-    "location": "Mahesh residence",
+    "title": "Mahesh Residence",
+    "location": "Residential Project",
     "metaRight": "Year: 2024 \u00b7 Built-up: 1800 sq ft",
     "category": "residential",
     "heroImage": "/images/mahesh/01.webp",
@@ -368,7 +382,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/mahesh/02.webp",
       "/images/mahesh/03.webp"
     ],
-    "description": "Mahesh residence \u2014 Residential project in Mahesh residence (Year: 2024 \u00b7 Built-up: 1800 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Mahesh Residence: Residential Architecture in Residential Project (Year: 2024 \u00b7 Built-up: 1800 sq ft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -376,12 +390,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Mahesh Residence \u2014 Residential Project | Residential Architecture by Terra72"
   },
   {
     "slug": "maputo_commercial_residential.html",
-    "title": "MAPUTO Commercial and Residential.",
-    "location": "MAPUTO Commercial and Residential.",
+    "title": "Maputo Commercial & Residential Complex (Master Archive)",
+    "location": "Maputo, Mozambique",
     "metaRight": "Year: 2016 \u00b7 Built-up: 280000 sq ft",
     "category": "residential",
     "heroImage": "/images/maputo/4.webp",
@@ -400,7 +415,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/maputo/12.webp",
       "/images/maputo/13.webp"
     ],
-    "description": "MAPUTO Commercial and Residential. \u2014 Residential project in MAPUTO Commercial and Residential. (Year: 2016 \u00b7 Built-up: 280000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Maputo Commercial & Residential Complex (Master Archive): Residential Architecture in Maputo, Mozambique (Year: 2016 \u00b7 Built-up: 280000 sq ft, 13 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -408,13 +423,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Maputo Commercial & Residential Complex (Master Archive) \u2014 Maputo, Mozambique | Residential Architecture by Terra72"
   },
   {
     "slug": "maputo_commercial_residential_16.html",
-    "title": "Commercial & Residential.",
-    "location": "Commercial and Residential - MAPUTO - Mozambique",
-    "metaRight": "Year: 2016 Built-up: 280000 sq ft",
+    "title": "Maputo Commercial & Residential Complex \u2014 Edition I",
+    "location": "Maputo, Mozambique",
+    "metaRight": "Year: 2016 \u00b7 Built-up: 280000 sq ft",
     "category": "residential",
     "heroImage": "/images/maputo/4.webp",
     "galleryImages": [
@@ -432,7 +448,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/maputo/12.webp",
       "/images/maputo/13.webp"
     ],
-    "description": "Commercial & Residential. \u2014 Residential project in Commercial and Residential - MAPUTO - Mozambique (Year: 2016 Built-up: 280000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Maputo Commercial & Residential Complex \u2014 Edition I: Residential Architecture in Maputo, Mozambique (Year: 2016 \u00b7 Built-up: 280000 sq ft, 13 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -440,13 +456,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Maputo Commercial & Residential Complex \u2014 Edition I \u2014 Maputo, Mozambique | Residential Architecture by Terra72"
   },
   {
     "slug": "maputo_commercial_residential_17.html",
-    "title": "Commercial & Residential.",
-    "location": "Commercial and Residential - MAPUTO - Mozambique",
-    "metaRight": "Year: 2016 Built-up: 280000 sq ft",
+    "title": "Maputo Commercial & Residential Complex \u2014 Edition II",
+    "location": "Maputo, Mozambique",
+    "metaRight": "Year: 2016 \u00b7 Built-up: 280000 sq ft",
     "category": "residential",
     "heroImage": "/images/maputo/4.webp",
     "galleryImages": [
@@ -464,7 +481,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/maputo/12.webp",
       "/images/maputo/13.webp"
     ],
-    "description": "Commercial & Residential. \u2014 Residential project in Commercial and Residential - MAPUTO - Mozambique (Year: 2016 Built-up: 280000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Maputo Commercial & Residential Complex \u2014 Edition II: Residential Architecture in Maputo, Mozambique (Year: 2016 \u00b7 Built-up: 280000 sq ft, 13 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -472,13 +489,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Maputo Commercial & Residential Complex \u2014 Edition II \u2014 Maputo, Mozambique | Residential Architecture by Terra72"
   },
   {
     "slug": "maputo_commercial_residential_18.html",
-    "title": "Commercial & Residential.",
-    "location": "Commercial and Residential - MAPUTO - Mozambique",
-    "metaRight": "Year: 2016 Built-up: 280000 sq ft",
+    "title": "Maputo Commercial & Residential Complex \u2014 Edition III",
+    "location": "Maputo, Mozambique",
+    "metaRight": "Year: 2016 \u00b7 Built-up: 280000 sq ft",
     "category": "residential",
     "heroImage": "/images/maputo/4.webp",
     "galleryImages": [
@@ -496,7 +514,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/maputo/12.webp",
       "/images/maputo/13.webp"
     ],
-    "description": "Commercial & Residential. \u2014 Residential project in Commercial and Residential - MAPUTO - Mozambique (Year: 2016 Built-up: 280000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Maputo Commercial & Residential Complex \u2014 Edition III: Residential Architecture in Maputo, Mozambique (Year: 2016 \u00b7 Built-up: 280000 sq ft, 13 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -504,13 +522,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Maputo Commercial & Residential Complex \u2014 Edition III \u2014 Maputo, Mozambique | Residential Architecture by Terra72"
   },
   {
     "slug": "mathanghi.html",
     "title": "Mathanghi Interior",
-    "location": "Interior - T.Nagar",
-    "metaRight": "Year: 2023 Built-up:1100 sq ft",
+    "location": "T. Nagar, Chennai",
+    "metaRight": "Year: 2023 \u00b7 Built-up: 1100 sq ft",
     "category": "interior",
     "heroImage": "/images/mathangi/02.webp",
     "galleryImages": [
@@ -533,7 +552,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/mathangi/18.webp",
       "/images/mathangi/19.webp"
     ],
-    "description": "Mathanghi Interior \u2014 Interior project in Interior - T.Nagar (Year: 2023 Built-up:1100 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Mathanghi Interior: Interior Design in T. Nagar, Chennai (Year: 2023 \u00b7 Built-up: 1100 sq ft, 18 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -541,13 +560,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Mathanghi Interior \u2014 T. Nagar, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "mozambique_condominium.html",
-    "title": "Condominium",
-    "location": "Condominium - Residence- Mozambique",
-    "metaRight": "Year: 2016 Built-up:568000 sq ft",
+    "title": "Mozambique Condominium \u2014 Phase View I",
+    "location": "Mozambique",
+    "metaRight": "Year: 2016 \u00b7 Built-up: 568000 sq ft",
     "category": "residential",
     "heroImage": "/images/mozombique/16.webp",
     "galleryImages": [
@@ -572,7 +592,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/mozombique/19.webp",
       "/images/mozombique/20.webp"
     ],
-    "description": "Condominium \u2014 Residential project in Condominium - Residence- Mozambique (Year: 2016 Built-up:568000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Mozambique Condominium \u2014 Phase View I: Residential Architecture in Mozambique (Year: 2016 \u00b7 Built-up: 568000 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -580,13 +600,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Mozambique Condominium \u2014 Phase View I \u2014 Mozambique | Residential Architecture by Terra72"
   },
   {
     "slug": "mozambique_condominium_24.html",
-    "title": "Condominium",
-    "location": "Condominium - Residence- Mozambique",
-    "metaRight": "Year: 2016 Built-up:568000 sq ft",
+    "title": "Mozambique Condominium \u2014 Phase View II",
+    "location": "Mozambique",
+    "metaRight": "Year: 2016 \u00b7 Built-up: 568000 sq ft",
     "category": "residential",
     "heroImage": "/images/mozombique/16.webp",
     "galleryImages": [
@@ -611,7 +632,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/mozombique/19.webp",
       "/images/mozombique/20.webp"
     ],
-    "description": "Condominium \u2014 Residential project in Condominium - Residence- Mozambique (Year: 2016 Built-up:568000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Mozambique Condominium \u2014 Phase View II: Residential Architecture in Mozambique (Year: 2016 \u00b7 Built-up: 568000 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -619,13 +640,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Mozambique Condominium \u2014 Phase View II \u2014 Mozambique | Residential Architecture by Terra72"
   },
   {
     "slug": "olympic_cards.html",
     "title": "Olympic Cards",
-    "location": "Interior - Parrys",
-    "metaRight": "Year: 2018 Built-up: 200 sq ft",
+    "location": "Parrys, Chennai",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 200 sq ft",
     "category": "interior",
     "heroImage": "/images/olympic_cards/05.webp",
     "galleryImages": [
@@ -639,7 +661,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/olympic_cards/09.webp",
       "/images/olympic_cards/10.webp"
     ],
-    "description": "Olympic Cards \u2014 Interior project in Interior - Parrys (Year: 2018 Built-up: 200 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Olympic Cards: Interior Design in Parrys, Chennai (Year: 2018 \u00b7 Built-up: 200 sq ft, 9 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -647,12 +669,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Olympic Cards \u2014 Parrys, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "peramanur_high_school.html",
-    "title": "Govt. Higher Secondary School",
-    "location": "Institutional - Peramanur",
+    "title": "Government Higher Secondary School",
+    "location": "Peramanur, Tamil Nadu",
     "metaRight": "Year: 2025 \u00b7 Built-up: 12000 sq ft",
     "category": "institutional",
     "heroImage": "/images/peramanur_high_school/4.webp",
@@ -665,7 +688,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/peramanur_high_school/6.webp",
       "/images/peramanur_high_school/7.webp"
     ],
-    "description": "Govt. Higher Secondary School \u2014 Institutional project in Institutional - Peramanur (Year: 2025 \u00b7 Built-up: 12000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Government Higher Secondary School: Institutional Architecture in Peramanur, Tamil Nadu (Year: 2025 \u00b7 Built-up: 12000 sq ft, 7 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -673,19 +696,20 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Government Higher Secondary School \u2014 Peramanur, Tamil Nadu | Institutional Architecture by Terra72"
   },
   {
     "slug": "prakash_residency.html",
     "title": "Prakash Residence",
-    "location": "Thiruninravur",
-    "metaRight": "Year: 2025 Built-up:1900 sq ft",
+    "location": "Thiruninravur, Chennai Region",
+    "metaRight": "Year: 2025 \u00b7 Built-up: 1900 sq ft",
     "category": "residential",
     "heroImage": "/images/prakash/01.webp",
     "galleryImages": [
       "/images/prakash/02.webp"
     ],
-    "description": "Prakash Residence \u2014 Residential project in Thiruninravur (Year: 2025 Built-up:1900 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Prakash Residence: Residential Architecture in Thiruninravur, Chennai Region (Year: 2025 \u00b7 Built-up: 1900 sq ft, 1 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -693,13 +717,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Prakash Residence \u2014 Thiruninravur, Chennai Region | Residential Architecture by Terra72"
   },
   {
     "slug": "sagar_appliances.html",
     "title": "Sagar Appliances",
-    "location": "Commercial-Dindukal",
-    "metaRight": "Year: 2019 Built-up:4000 sq ft",
+    "location": "Dindigul, Tamil Nadu",
+    "metaRight": "Year: 2019 \u00b7 Built-up: 4000 sq ft",
     "category": "commercial",
     "heroImage": "/images/sagar/01.webp",
     "galleryImages": [
@@ -709,7 +734,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/sagar/04.webp",
       "/images/sagar/05.webp"
     ],
-    "description": "Sagar Appliances \u2014 Commercial project in Commercial-Dindukal (Year: 2019 Built-up:4000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Sagar Appliances: Commercial Design in Dindigul, Tamil Nadu (Year: 2019 \u00b7 Built-up: 4000 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -717,13 +742,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Sagar Appliances \u2014 Dindigul, Tamil Nadu | Commercial Design by Terra72"
   },
   {
     "slug": "sagar_residence.html",
-    "title": "Sagar Residence",
-    "location": "Residence - Dindukal",
-    "metaRight": "Year: 2018 Built-up: 6000 sq ft",
+    "title": "Sagar Residence Interiors (16-View Gallery)",
+    "location": "Dindigul, Tamil Nadu",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 6000 sq ft",
     "category": "interior",
     "heroImage": "/images/sagar-residence/9.webp",
     "galleryImages": [
@@ -744,7 +770,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/sagar/01.webp",
       "/images/sagar/01.webp"
     ],
-    "description": "Sagar Residence \u2014 Interior project in Residence - Dindukal (Year: 2018 Built-up: 6000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Sagar Residence Interiors (16-View Gallery): Interior Design in Dindigul, Tamil Nadu (Year: 2018 \u00b7 Built-up: 6000 sq ft, 16 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -752,13 +778,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Sagar Residence Interiors (16-View Gallery) \u2014 Dindigul, Tamil Nadu | Interior Design by Terra72"
   },
   {
     "slug": "sagar_residence_2.html",
-    "title": "Sagar Residence",
-    "location": "Residence - Dindukal",
-    "metaRight": "Year: 2018 Built-up: 6000 sq ft",
+    "title": "Sagar Residence Interiors (Highlights Edition)",
+    "location": "Dindigul, Tamil Nadu",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 6000 sq ft",
     "category": "interior",
     "heroImage": "/images/sagar-residence/1.webp",
     "galleryImages": [
@@ -766,7 +793,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/sagar-residence/2.webp",
       "/images/sagar-residence/3.webp"
     ],
-    "description": "Sagar Residence \u2014 Interior project in Residence - Dindukal (Year: 2018 Built-up: 6000 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Sagar Residence Interiors (Highlights Edition): Interior Design in Dindigul, Tamil Nadu (Year: 2018 \u00b7 Built-up: 6000 sq ft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -774,12 +801,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Sagar Residence Interiors (Highlights Edition) \u2014 Dindigul, Tamil Nadu | Interior Design by Terra72"
   },
   {
     "slug": "serene.html",
-    "title": "Serene",
-    "location": "Ahok Nagar",
+    "title": "Serene Apartment (Archive View)",
+    "location": "Ashok Nagar, Chennai",
     "metaRight": "Year: 2019 \u00b7 Built-up: 13400sq ft",
     "category": "residential",
     "heroImage": "/images/serene/3.webp",
@@ -788,7 +816,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/serene/2.webp",
       "/images/serene/3.webp"
     ],
-    "description": "Serene \u2014 Residential project in Ahok Nagar (Year: 2019 \u00b7 Built-up: 13400sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Serene Apartment (Archive View): Residential Architecture in Ashok Nagar, Chennai (Year: 2019 \u00b7 Built-up: 13400sq ft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -796,13 +824,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Serene Apartment (Archive View) \u2014 Ashok Nagar, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "serene_appartment.html",
     "title": "Serene Apartment",
-    "location": "Apartment - Ashok Nagar",
-    "metaRight": "Year: 2019 Built-up: 13400 sq ft",
+    "location": "Ashok Nagar, Chennai",
+    "metaRight": "Year: 2019 \u00b7 Built-up: 13400 sq ft",
     "category": "residential",
     "heroImage": "/images/serene/1.webp",
     "galleryImages": [
@@ -810,7 +839,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/serene/2.webp",
       "/images/serene/3.webp"
     ],
-    "description": "Serene Apartment \u2014 Residential project in Apartment - Ashok Nagar (Year: 2019 Built-up: 13400 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Serene Apartment: Residential Architecture in Ashok Nagar, Chennai (Year: 2019 \u00b7 Built-up: 13400 sq ft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -818,13 +847,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Serene Apartment \u2014 Ashok Nagar, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "shiva_residence_interior.html",
-    "title": "Shiva Interior",
-    "location": "Interior - Korattur",
-    "metaRight": "Year: 2024 Built-up: 4800 sq ft",
+    "title": "Shiva Residence Interior",
+    "location": "Korattur, Chennai",
+    "metaRight": "Year: 2024 \u00b7 Built-up: 4800 sq ft",
     "category": "interior",
     "heroImage": "/images/vexo.webp",
     "galleryImages": [
@@ -834,7 +864,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/06.webp",
       "/images/07.webp"
     ],
-    "description": "Shiva Interior \u2014 Interior project in Interior - Korattur (Year: 2024 Built-up: 4800 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Shiva Residence Interior: Interior Design in Korattur, Chennai (Year: 2024 \u00b7 Built-up: 4800 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -842,13 +872,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Shiva Residence Interior \u2014 Korattur, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "siva_interior.html",
-    "title": "Siva Residence",
-    "location": "Korattur",
-    "metaRight": "Year: 2022 Built-up: 4800 sq ft",
+    "title": "Siva Residence Interior & Facade",
+    "location": "Korattur, Chennai",
+    "metaRight": "Year: 2022 \u00b7 Built-up: 4800 sq ft",
     "category": "interior",
     "heroImage": "/images/siva/02.webp",
     "galleryImages": [
@@ -894,7 +925,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/siva/40.webp",
       "/images/siva/41.webp"
     ],
-    "description": "Siva Residence \u2014 Interior project in Korattur (Year: 2022 Built-up: 4800 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Siva Residence Interior & Facade: Interior Design in Korattur, Chennai (Year: 2022 \u00b7 Built-up: 4800 sq ft, 41 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -902,12 +933,13 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Siva Residence Interior & Facade \u2014 Korattur, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "siva_residency.html",
     "title": "Siva Residency",
-    "location": "Arun Interior - Iyyapanthangal",
+    "location": "Iyyappanthangal, Chennai",
     "metaRight": "Year: 2019 \u00b7 Built-up: 1300 sq ft",
     "category": "interior",
     "heroImage": "/images/arun/03.webp",
@@ -920,7 +952,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/arun/06.webp",
       "/images/arun/07.webp"
     ],
-    "description": "Siva Residency \u2014 Interior project in Arun Interior - Iyyapanthangal (Year: 2019 \u00b7 Built-up: 1300 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Siva Residency: Interior Design in Iyyappanthangal, Chennai (Year: 2019 \u00b7 Built-up: 1300 sq ft, 7 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -928,13 +960,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Siva Residency \u2014 Iyyappanthangal, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "sm_group_row_house.html",
     "title": "SM Group Row House",
-    "location": "Row House - Ponneri",
-    "metaRight": "Year: 2024 Built-up: 1600 sq ft",
+    "location": "Ponneri, Chennai Region",
+    "metaRight": "Year: 2024 \u00b7 Built-up: 1600 sq ft",
     "category": "residential",
     "heroImage": "/images/sm-group-row-house/sm-group-row-house1.webp",
     "galleryImages": [
@@ -947,7 +980,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/sm-group-row-house/sm-group-row-house7.webp",
       "/images/sm-group-row-house/sm-group-row-house8.webp"
     ],
-    "description": "SM Group Row House \u2014 Residential project in Row House - Ponneri (Year: 2024 Built-up: 1600 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "SM Group Row House: Residential Architecture in Ponneri, Chennai Region (Year: 2024 \u00b7 Built-up: 1600 sq ft, 8 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -955,13 +988,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "SM Group Row House \u2014 Ponneri, Chennai Region | Residential Architecture by Terra72"
   },
   {
     "slug": "soundar_residence.html",
     "title": "Soundar Residence",
-    "location": "Residence - Thiruverkadu",
-    "metaRight": "Year: 2025 Built-up: 3700 sq ft",
+    "location": "Thiruverkadu, Chennai",
+    "metaRight": "Year: 2025 \u00b7 Built-up: 3700 sq ft",
     "category": "residential",
     "heroImage": "/images/soundar/1.webp",
     "galleryImages": [
@@ -969,7 +1003,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/soundar/2.webp",
       "/images/soundar/3.webp"
     ],
-    "description": "Soundar Residence \u2014 Residential project in Residence - Thiruverkadu (Year: 2025 Built-up: 3700 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Soundar Residence: Residential Architecture in Thiruverkadu, Chennai (Year: 2025 \u00b7 Built-up: 3700 sq ft, 3 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -977,13 +1011,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Soundar Residence \u2014 Thiruverkadu, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "spartan_house.html",
     "title": "Spartan House",
-    "location": "Residency - Mugapair",
-    "metaRight": "Year: 2018 Built-up:3200 sq ft",
+    "location": "Mogappair, Chennai",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 3200 sq ft",
     "category": "interior",
     "heroImage": "/images/spartan/03.webp",
     "galleryImages": [
@@ -1000,7 +1035,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/spartan/11.webp",
       "/images/spartan/12.webp"
     ],
-    "description": "Spartan House \u2014 Interior project in Residency - Mugapair (Year: 2018 Built-up:3200 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Spartan House: Interior Design in Mogappair, Chennai (Year: 2018 \u00b7 Built-up: 3200 sq ft, 12 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1008,13 +1043,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Spartan House \u2014 Mogappair, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "studio_11.html",
     "title": "Studio 11",
-    "location": "Interior - Keelpak",
-    "metaRight": "Year: 2017 Built-up: 800 sq ft",
+    "location": "Kilpauk, Chennai",
+    "metaRight": "Year: 2017 \u00b7 Built-up: 800 sq ft",
     "category": "interior",
     "heroImage": "/images/studio11/01.webp",
     "galleryImages": [
@@ -1023,7 +1059,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/studio11/04.webp",
       "/images/studio11/01.webp"
     ],
-    "description": "Studio 11 \u2014 Interior project in Interior - Keelpak (Year: 2017 Built-up: 800 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Studio 11: Interior Design in Kilpauk, Chennai (Year: 2017 \u00b7 Built-up: 800 sq ft, 4 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1031,13 +1067,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Studio 11 \u2014 Kilpauk, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "twinvilla_interior.html",
     "title": "Twinvilla Interior",
-    "location": "Interior - Thambaram",
-    "metaRight": "Year: 2019 Built-up: 1800 sq ft",
+    "location": "Tambaram, Chennai",
+    "metaRight": "Year: 2019 \u00b7 Built-up: 1800 sq ft",
     "category": "interior",
     "heroImage": "/images/twin_villa/02.webp",
     "galleryImages": [
@@ -1047,7 +1084,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/twin_villa/05.webp",
       "/images/twin_villa/02.webp"
     ],
-    "description": "Twinvilla Interior \u2014 Interior project in Interior - Thambaram (Year: 2019 Built-up: 1800 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "Twinvilla Interior: Interior Design in Tambaram, Chennai (Year: 2019 \u00b7 Built-up: 1800 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1055,13 +1092,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "Twinvilla Interior \u2014 Tambaram, Chennai | Interior Design by Terra72"
   },
   {
     "slug": "vexo_luxury_villa_north_facing.html",
-    "title": "VEXO Luxury Villa",
-    "location": "North Facing - Injambakkam",
-    "metaRight": "Year: 2015 Built-up:8500 sq ft",
+    "title": "VEXO Luxury Villa \u2014 North Facing",
+    "location": "North Facing \u00b7 Injambakkam, Chennai",
+    "metaRight": "Year: 2015 \u00b7 Built-up: 8500 sq ft",
     "category": "residential",
     "heroImage": "/images/vexo.webp",
     "galleryImages": [
@@ -1071,7 +1109,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/06.webp",
       "/images/07.webp"
     ],
-    "description": "VEXO Luxury Villa \u2014 Residential project in North Facing - Injambakkam (Year: 2015 Built-up:8500 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VEXO Luxury Villa \u2014 North Facing: Residential Architecture in North Facing \u00b7 Injambakkam, Chennai (Year: 2015 \u00b7 Built-up: 8500 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1079,13 +1117,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VEXO Luxury Villa \u2014 North Facing \u2014 North Facing \u00b7 Injambakkam, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "vexo_luxury_villa_south_facing.html",
-    "title": "VEXO Luxury Villa",
-    "location": "South Facing - Injambakkam",
-    "metaRight": "Year: 2015 Built-up:7900 sq ft",
+    "title": "VEXO Luxury Villa \u2014 South Facing",
+    "location": "South Facing \u00b7 Injambakkam, Chennai",
+    "metaRight": "Year: 2015 \u00b7 Built-up: 7900 sq ft",
     "category": "residential",
     "heroImage": "/images/vexo.webp",
     "galleryImages": [
@@ -1095,7 +1134,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/06.webp",
       "/images/07.webp"
     ],
-    "description": "VEXO Luxury Villa \u2014 Residential project in South Facing - Injambakkam (Year: 2015 Built-up:7900 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VEXO Luxury Villa \u2014 South Facing: Residential Architecture in South Facing \u00b7 Injambakkam, Chennai (Year: 2015 \u00b7 Built-up: 7900 sq ft, 5 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1103,13 +1142,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VEXO Luxury Villa \u2014 South Facing \u2014 South Facing \u00b7 Injambakkam, Chennai | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-10.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - East Facing S+2",
-    "metaRight": "Year: 2018 Built-up:2900sqft",
+    "title": "VP Promoters Villa \u2014 East Facing S+2 Plot 10",
+    "location": "Nolambur, Chennai (East Facing S+2)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 2900 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1134,7 +1174,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - East Facing S+2 (Year: 2018 Built-up:2900sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 East Facing S+2 Plot 10: Residential Architecture in Nolambur, Chennai (East Facing S+2) (Year: 2018 \u00b7 Built-up: 2900 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1142,13 +1182,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 East Facing S+2 Plot 10 \u2014 Nolambur, Chennai (East Facing S+2) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-11.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - South Facing S+2",
-    "metaRight": "Year: 2018 Built-up:3200sqft",
+    "title": "VP Promoters Villa \u2014 South Facing S+2 Plot 11",
+    "location": "Nolambur, Chennai (South Facing S+2)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 3200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1173,7 +1214,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - South Facing S+2 (Year: 2018 Built-up:3200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 South Facing S+2 Plot 11: Residential Architecture in Nolambur, Chennai (South Facing S+2) (Year: 2018 \u00b7 Built-up: 3200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1181,13 +1222,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 South Facing S+2 Plot 11 \u2014 Nolambur, Chennai (South Facing S+2) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-12.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - South Facing",
-    "metaRight": "Year: 2018 Built-up:2200sqft",
+    "title": "VP Promoters Villa \u2014 South Facing Plot 12",
+    "location": "Nolambur, Chennai (South Facing)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 2200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1212,7 +1254,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - South Facing (Year: 2018 Built-up:2200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 South Facing Plot 12: Residential Architecture in Nolambur, Chennai (South Facing) (Year: 2018 \u00b7 Built-up: 2200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1220,13 +1262,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 South Facing Plot 12 \u2014 Nolambur, Chennai (South Facing) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-13.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - East Facing",
-    "metaRight": "Year: 2018 Built-up:1980sqft",
+    "title": "VP Promoters Villa \u2014 East Facing Plot 13",
+    "location": "Nolambur, Chennai (East Facing)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 1980 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1251,7 +1294,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - East Facing (Year: 2018 Built-up:1980sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 East Facing Plot 13: Residential Architecture in Nolambur, Chennai (East Facing) (Year: 2018 \u00b7 Built-up: 1980 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1259,13 +1302,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 East Facing Plot 13 \u2014 Nolambur, Chennai (East Facing) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-14.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - South Facing S+2",
-    "metaRight": "Year: 2018 Built-up:3200sqft",
+    "title": "VP Promoters Villa \u2014 South Facing S+2 Plot 14",
+    "location": "Nolambur, Chennai (South Facing S+2)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 3200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1290,7 +1334,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - South Facing S+2 (Year: 2018 Built-up:3200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 South Facing S+2 Plot 14: Residential Architecture in Nolambur, Chennai (South Facing S+2) (Year: 2018 \u00b7 Built-up: 3200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1298,13 +1342,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 South Facing S+2 Plot 14 \u2014 Nolambur, Chennai (South Facing S+2) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-15.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - South Facing",
-    "metaRight": "Year: 2018 Built-up:2200sqft",
+    "title": "VP Promoters Villa \u2014 South Facing Plot 15",
+    "location": "Nolambur, Chennai (South Facing)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 2200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1329,7 +1374,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - South Facing (Year: 2018 Built-up:2200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 South Facing Plot 15: Residential Architecture in Nolambur, Chennai (South Facing) (Year: 2018 \u00b7 Built-up: 2200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1337,13 +1382,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 South Facing Plot 15 \u2014 Nolambur, Chennai (South Facing) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-7.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - North Facing",
-    "metaRight": "Year: 2018 Built-up:2200sqft",
+    "title": "VP Promoters Villa \u2014 North Facing Plot 7",
+    "location": "Nolambur, Chennai (North Facing)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 2200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1368,7 +1414,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - North Facing (Year: 2018 Built-up:2200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 North Facing Plot 7: Residential Architecture in Nolambur, Chennai (North Facing) (Year: 2018 \u00b7 Built-up: 2200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1376,13 +1422,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 North Facing Plot 7 \u2014 Nolambur, Chennai (North Facing) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-8.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - West Facing",
-    "metaRight": "Year: 2018 Built-up:1980sqft",
+    "title": "VP Promoters Villa \u2014 West Facing Plot 8",
+    "location": "Nolambur, Chennai (West Facing)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 1980 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1407,7 +1454,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - West Facing (Year: 2018 Built-up:1980sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 West Facing Plot 8: Residential Architecture in Nolambur, Chennai (West Facing) (Year: 2018 \u00b7 Built-up: 1980 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1415,13 +1462,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 West Facing Plot 8 \u2014 Nolambur, Chennai (West Facing) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing-9.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - North Facing S+2",
-    "metaRight": "Year: 2018 Built-up:3200sqft",
+    "title": "VP Promoters Villa \u2014 North Facing S+2 Plot 9",
+    "location": "Nolambur, Chennai (North Facing S+2)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 3200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1446,7 +1494,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - North Facing S+2 (Year: 2018 Built-up:3200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 North Facing S+2 Plot 9: Residential Architecture in Nolambur, Chennai (North Facing S+2) (Year: 2018 \u00b7 Built-up: 3200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1454,13 +1502,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 North Facing S+2 Plot 9 \u2014 Nolambur, Chennai (North Facing S+2) | Residential Architecture by Terra72"
   },
   {
     "slug": "vp_promoters_vill_north_facing.html",
-    "title": "VP Promotors Villa",
-    "location": "Villa - Nolambur - North Facing",
-    "metaRight": "Year: 2018 Built-up:2200sqft",
+    "title": "VP Promoters Villa \u2014 North Facing (2,200 sq ft)",
+    "location": "Nolambur, Chennai (North Facing)",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 2200 sq ft",
     "category": "residential",
     "heroImage": "/images/vp_promoters_vill/1.webp",
     "galleryImages": [
@@ -1485,7 +1534,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/vp_promoters_vill/19.webp",
       "/images/vp_promoters_vill/20.webp"
     ],
-    "description": "VP Promotors Villa \u2014 Residential project in Villa - Nolambur - North Facing (Year: 2018 Built-up:2200sqft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "VP Promoters Villa \u2014 North Facing (2,200 sq ft): Residential Architecture in Nolambur, Chennai (North Facing) (Year: 2018 \u00b7 Built-up: 2200 sq ft, 20 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1493,13 +1542,14 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "VP Promoters Villa \u2014 North Facing (2,200 sq ft) \u2014 Nolambur, Chennai (North Facing) | Residential Architecture by Terra72"
   },
   {
     "slug": "wintv_corporate_office_interior.html",
-    "title": "WIN TV Office",
-    "location": "Commercial - Interior - Spencerplaza",
-    "metaRight": "Year: 2018 Built-up:3500 sq ft",
+    "title": "WIN TV Corporate Office Interior",
+    "location": "Spencer Plaza, Anna Salai, Chennai",
+    "metaRight": "Year: 2018 \u00b7 Built-up: 3500 sq ft",
     "category": "interior",
     "heroImage": "/images/wintv/01.webp",
     "galleryImages": [
@@ -1511,7 +1561,7 @@ export const PROJECTS: ProjectRecord[] = [
       "/images/wintv/06.webp",
       "/images/wintv/07.webp"
     ],
-    "description": "WIN TV Office \u2014 Interior project in Commercial - Interior - Spencerplaza (Year: 2018 Built-up:3500 sq ft). Delivered by Terra72 with integrated Architecture, Interiors, and Project Management Consultancy (PMC).",
+    "description": "WIN TV Corporate Office Interior: Interior Design in Spencer Plaza, Anna Salai, Chennai (Year: 2018 \u00b7 Built-up: 3500 sq ft, 7 project views) by Terra72\u2014integrated Architecture, Interior Design & PMC studio in Chennai.",
     "highlights": [
       "Architecture",
       "Interiors",
@@ -1519,7 +1569,8 @@ export const PROJECTS: ProjectRecord[] = [
       "Sustainability"
     ],
     "nextHref": "/contact.html",
-    "nextTitle": "Let's Talk."
+    "nextTitle": "Let's Talk.",
+    "seoTitle": "WIN TV Corporate Office Interior \u2014 Spencer Plaza, Anna Salai, Chennai | Interior Design by Terra72"
   }
 ];
 

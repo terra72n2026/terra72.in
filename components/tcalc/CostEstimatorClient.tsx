@@ -312,8 +312,8 @@ export function CostEstimatorClient() {
 
         <div className="tcalc-header">
           <div className="tcalc-title">
-            <h1>Terra72.in</h1>
-            <p>Project Cost Estimator</p>
+            <h1>Construction &amp; Interior Cost Estimator</h1>
+            <p>Terra72 · Architecture · Interiors · PMC (Guindy, Chennai)</p>
           </div>
           <div className="tcalc-client-box">
             <div className="tcalc-field-row">

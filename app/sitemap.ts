@@ -25,6 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
+    ...SITE_CONFIG.serviceLandingLinks.map((service) => ({
+      url: `${baseUrl}${service.href}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.9,
+    })),
     {
       url: `${baseUrl}/portfolio.html`,
       lastModified: now,

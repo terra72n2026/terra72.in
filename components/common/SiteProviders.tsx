@@ -205,20 +205,19 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
           );
         });
 
-        // Masked list items reveal (.has-mask)
+        // Masked list items reveal (.has-mask) — keep full AA contrast at all scroll positions
         document.querySelectorAll<HTMLElement>('.has-mask').forEach((el, idx) => {
           gsap.fromTo(
             el,
-            { opacity: 0.18, y: 18 },
+            { y: 12 },
             {
-              opacity: 1,
               y: 0,
-              duration: 0.55,
-              delay: (idx % 6) * 0.04,
+              duration: 0.45,
+              delay: (idx % 6) * 0.03,
               ease: 'power2.out',
               scrollTrigger: {
                 trigger: el,
-                start: 'top 92%',
+                start: 'top 95%',
                 once: true,
               },
             }

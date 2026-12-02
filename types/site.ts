@@ -9,6 +9,7 @@ export type ProjectCategory =
 export interface ProjectRecord {
   slug: string; // exact URL filename, e.g. "sagar_residence.html"
   title: string;
+  seoTitle?: string;
   location: string;
   metaRight: string;
   category: ProjectCategory;

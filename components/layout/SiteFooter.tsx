@@ -2,7 +2,6 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { SITE_CONFIG } from '@/lib/site-config';
 
 export function SiteFooter() {
   const scrollToTop = () => {
@@ -37,34 +36,21 @@ export function SiteFooter() {
           <Link className="link" href="/">
             Terra72
           </Link>
-          . All rights reserved.
+          {' · '}Guindy, Chennai{' · '}
+          <Link className="link" href="/tcalc.html">
+            Cost Estimator
+          </Link>
         </div>
       </div>
 
       <div className="clapat-footer-right">
-        <div id="footer-socials" className="socials-wrap">
-          <div className="socials-icon">
-            <i className="fa-solid fa-share-nodes" aria-hidden="true" />
-          </div>
-          <div className="socials-text">Follow Us</div>
-          <ul className="socials">
-            {SITE_CONFIG.socialLinks.map((social) => (
-              <li key={social.name}>
-                <span className="parallax-wrap">
-                  <a
-                    className="parallax-element"
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={social.name}
-                  >
-                    {social.label}
-                  </a>
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <nav aria-label="Footer Quick Links" className="t72-footer-links">
+          <Link href="/residential-architects-chennai.html">Residential</Link>
+          <Link href="/interior-designers-chennai.html">Interiors</Link>
+          <Link href="/commercial-interior-design-chennai.html">Commercial</Link>
+          <Link href="/turnkey-architecture-pmc-chennai.html">Turnkey &amp; PMC</Link>
+          <Link href="/contact.html">Contact</Link>
+        </nav>
       </div>
     </footer>
   );

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Inter, Roboto_Mono } from 'next/font/google';
 import '@/styles/globals.css';
 import { SiteProviders } from '@/components/common/SiteProviders';
-import { getOrganizationJsonLd } from '@/lib/seo';
+import { getOrganizationJsonLd, getWebSiteJsonLd } from '@/lib/seo';
 import { SITE_CONFIG } from '@/lib/site-config';
 
 const inter = Inter({
@@ -36,6 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const orgJsonLd = getOrganizationJsonLd();
+  const webSiteJsonLd = getWebSiteJsonLd();
 
   return (
     <html lang="en" className={`${inter.variable} ${robotoMono.variable}`}>
@@ -43,6 +44,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
         />
         <SiteProviders>{children}</SiteProviders>
       </body>

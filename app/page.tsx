@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { OverlappingServicesShowcase } from '@/components/portfolio/OverlappingServicesShowcase';
@@ -7,20 +8,65 @@ import { HomeResortGallery } from '@/components/portfolio/HomeResortGallery';
 import { AutoPopupTrigger } from '@/components/common/AutoPopupTrigger';
 import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
-import { buildPageMetadata } from '@/lib/seo';
-import { HOME_SERVICE_CARDS } from '@/lib/site-config';
+import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
+import { buildPageMetadata, getWebPageJsonLd } from '@/lib/seo';
+import { HOME_SERVICE_CARDS, SITE_CONFIG } from '@/lib/site-config';
 
 export const metadata = buildPageMetadata({
-  title: 'Terra72 – Architecture · Interiors · PMC',
+  title: 'Terra72 — Architects, Interior Designers & PMC Studio in Chennai',
   description:
-    'Terra72 delivers integrated Architecture, Interiors, and Project Management Consultancy (PMC) services rooted in Chennai—designing thoughtful, high-performance spaces across India.',
+    'Terra72 is an architecture, interior design, and project management consultancy (PMC) studio in Guindy, Chennai—delivering residences, villas, commercial interiors, and turnkey projects across India.',
   path: '/',
   image: '/images/projects/residential.webp',
+  keywords: [
+    'Terra72',
+    'Architects in Chennai',
+    'Architectural design studio Chennai',
+    'Interior designers in Chennai',
+    'Architecture and interior design company in Chennai',
+    'Project Management Consultancy Chennai',
+  ],
 });
 
+const HOME_FAQS: FaqItem[] = [
+  {
+    question: 'What services does Terra72 offer in Chennai?',
+    answer:
+      'Terra72 provides integrated Architectural Design & Planning, Interior Design & Execution, Project Management Consultancy (PMC), Construction Documentation (GFC & BIM), and 3D Architectural Visualization from our studio in Guindy, Chennai.',
+  },
+  {
+    question: 'Where is Terra72 located and which areas do you serve?',
+    answer:
+      `Our studio is located at ${SITE_CONFIG.addressSingleLine}. We execute residential, commercial, institutional, and interior projects across Chennai neighborhoods—including Injambakkam, Nolambur, Korattur, Ashok Nagar, T. Nagar, Kilpauk, Egmore, Tambaram, and Mogappair—as well as Tamil Nadu and selected international developments.`,
+  },
+  {
+    question: 'Does Terra72 handle turnkey interior execution and statutory approvals?',
+    answer:
+      'Yes. Alongside concept and GFC architectural drawings, Terra72 supports zoning and setback compliance, authority drawing submissions, vendor tendering, BOQ tracking, and turnkey on-site supervision through handover.',
+  },
+  {
+    question: 'How can I estimate a project budget or request a consultation?',
+    answer:
+      'You can calculate an initial construction and interior fit-out budget on our Cost Estimator page or submit your plot location, area, and project scope through the Contact page or by calling +91 93443 38841.',
+  },
+];
+
 export default function HomePage() {
+  const webPage = getWebPageJsonLd({
+    type: 'WebPage',
+    path: '/',
+    title: 'Terra72 — Architects, Interior Designers & PMC Studio in Chennai',
+    description:
+      'Terra72 delivers integrated Architecture, Interiors, and Project Management Consultancy (PMC) services from Guindy, Chennai across India.',
+    image: '/images/projects/residential.webp',
+  });
+
   return (
     <PageShell theme="dark-content" bgColor="#f4f4f4" isHome>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPage) }}
+      />
       <AutoPopupTrigger />
 
       {/* Hero Section */}
@@ -123,7 +169,7 @@ export default function HomePage() {
           <div className="one_fourth">
             <ul className="moz-lists secondary-font">
               <li id="architecture" className="link has-mask ease-scrub once-play">
-                <strong>Architecture</strong>
+                <h3 className="t72-service-subhead">Architecture</h3>
               </li>
               <li className="link has-mask ease-scrub once-play">
                 Residential, Commercial, Institutional
@@ -140,7 +186,7 @@ export default function HomePage() {
           <div className="one_fourth last" data-speed="-0.3">
             <ul className="moz-lists secondary-font">
               <li id="interior" className="link has-mask ease-scrub once-play">
-                <strong>Interior</strong>
+                <h3 className="t72-service-subhead">Interior</h3>
               </li>
               <li className="link has-mask ease-scrub once-play">
                 Residential &amp; Corporate Interiors
@@ -152,7 +198,7 @@ export default function HomePage() {
                 Furniture &amp; Space Optimization
               </li>
               <li id="pmc" className="link has-mask ease-scrub once-play">
-                <strong>PMC</strong>
+                <h3 className="t72-service-subhead">PMC</h3>
               </li>
               <li className="link has-mask ease-scrub once-play">
                 Feasibility, Budgeting &amp; Tendering
@@ -166,6 +212,34 @@ export default function HomePage() {
             </ul>
           </div>
         </div>
+
+        {/* Chennai Services & Quick Answers */}
+        <section className="t72-seo-section" aria-label="Chennai Architecture and Interior Services">
+          <div className="t72-seo-container">
+            <div className="t72-seo-head">
+              <p className="t72-seo-eyebrow secondary-font">STUDIO IN GUINDY, CHENNAI</p>
+              <h2 className="t72-seo-h2">Architecture, Interior Design &amp; Turnkey PMC Across Chennai</h2>
+              <p className="t72-seo-lead">
+                Founded by Prasanth Kumar at {SITE_CONFIG.addressSingleLine}, Terra72 pairs
+                architectural planning with interior execution and structured Project Management
+                Consultancy for residential villas, apartments, commercial offices, institutional
+                buildings, and retail spaces.
+              </p>
+            </div>
+            <div className="t72-archive-strip">
+              {SITE_CONFIG.serviceLandingLinks.map((item) => (
+                <Link key={item.href} href={item.href} className="t72-archive-pill">
+                  {item.label} &rarr;
+                </Link>
+              ))}
+              <Link href="/tcalc.html" className="t72-archive-pill">
+                Construction Cost Estimator &rarr;
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        <FaqSection eyebrow="STUDIO FAQS" heading="Terra72 Chennai — Frequently Asked Questions" faqs={HOME_FAQS} />
 
         {/* Divider */}
         <div className="content-row full light-section" data-bgcolor="#f4f4f4">

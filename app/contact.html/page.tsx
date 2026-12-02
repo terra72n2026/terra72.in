@@ -5,14 +5,20 @@ import { ContactForm } from '@/components/enquiry/ContactForm';
 import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
 import { SITE_CONFIG } from '@/lib/site-config';
-import { buildPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
+import { buildPageMetadata, getBreadcrumbJsonLd, getWebPageJsonLd } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: "Contact Us — Let's Connect | Chennai Office & Careers",
+  title: 'Contact Terra72 — Guindy, Chennai Architecture & Interiors Studio',
   description:
-    'Get in touch with Terra72 in Guindy, Chennai for Architecture, Interiors, and PMC project enquiries or explore career opportunities.',
+    'Visit Terra72 at #85, 4th Floor, Lotus Tower, Anna Salai, Guindy, Chennai - 600032, call +91 93443 38841, or submit your architectural, interior design, or PMC enquiry.',
   path: '/contact.html',
   image: '/images/moz-logo-white.webp',
+  keywords: [
+    'Contact Terra72',
+    'Architects in Guindy Chennai',
+    'Terra72 Guindy office address',
+    'Interior designer Chennai contact',
+  ],
 });
 
 export default function ContactPage() {
@@ -20,12 +26,23 @@ export default function ContactPage() {
     { name: 'Home', path: '/' },
     { name: 'Contact', path: '/contact.html' },
   ]);
+  const webPage = getWebPageJsonLd({
+    type: 'ContactPage',
+    path: '/contact.html',
+    title: 'Contact Terra72 — Guindy, Chennai Architecture & Interiors Studio',
+    description:
+      'Contact Terra72 in Guindy, Chennai for architectural, interior design, and PMC project enquiries and careers.',
+  });
 
   return (
     <PageShell theme="light-content" bgColor="#0c0c0c">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPage) }}
       />
 
       {/* Hero Section */}
@@ -178,6 +195,26 @@ export default function ContactPage() {
                   <div className="contact-content">
                     <span className="label">Phone</span>
                     <a href={SITE_CONFIG.phoneHref}>{SITE_CONFIG.phoneDisplay}</a>
+                  </div>
+                </div>
+
+                <div className="contact-item">
+                  <div className="icon-circle">
+                    <i className="fa-solid fa-location-dot" aria-hidden="true" />
+                  </div>
+                  <div className="contact-content">
+                    <span className="label">Chennai Studio Address</span>
+                    <address
+                      style={{
+                        fontStyle: 'normal',
+                        fontSize: 16,
+                        fontWeight: 600,
+                        lineHeight: 1.5,
+                        color: '#111827',
+                      }}
+                    >
+                      {SITE_CONFIG.addressSingleLine}, Tamil Nadu, India
+                    </address>
                   </div>
                 </div>
               </div>

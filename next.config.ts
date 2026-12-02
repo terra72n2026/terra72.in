@@ -42,6 +42,26 @@ const nextConfig: NextConfig = {
         destination: '/tcalc.html',
         permanent: true,
       },
+      {
+        source: '/residential-architects-chennai',
+        destination: '/residential-architects-chennai.html',
+        permanent: true,
+      },
+      {
+        source: '/interior-designers-chennai',
+        destination: '/interior-designers-chennai.html',
+        permanent: true,
+      },
+      {
+        source: '/commercial-interior-design-chennai',
+        destination: '/commercial-interior-design-chennai.html',
+        permanent: true,
+      },
+      {
+        source: '/turnkey-architecture-pmc-chennai',
+        destination: '/turnkey-architecture-pmc-chennai.html',
+        permanent: true,
+      },
     ];
   },
   async headers() {

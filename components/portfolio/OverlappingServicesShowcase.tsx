@@ -11,7 +11,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function OverlappingServicesShowcase() {
   const wrapperRef = useRef<HTMLDivElement>(null);
-  const galleryRef = useRef<HTMLUListElement>(null);
+  const galleryRef = useRef<HTMLDivElement>(null);
   const endPinRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -25,7 +25,7 @@ export function OverlappingServicesShowcase() {
     mm.add('(min-width: 1025px)', () => {
       const ctx = gsap.context(() => {
         const slides = Array.from(
-          gallery.querySelectorAll<HTMLLIElement>('.overlapping-slide')
+          gallery.querySelectorAll<HTMLDivElement>('.overlapping-slide')
         );
 
         slides.forEach((slide, index) => {
@@ -126,18 +126,18 @@ export function OverlappingServicesShowcase() {
                 ref={wrapperRef}
                 className="overlapping-gallery-wrapper fit-thumb-screen fit-with-cover pin-ready"
               >
-                {/* Invisible clone spacers reserve total vertical height on desktop while ul.overlapping-gallery pins */}
-                <ul className="overlapping-gallery-clone" aria-hidden="true">
+                {/* Invisible clone spacers reserve total vertical height on desktop while overlapping-gallery pins */}
+                <div className="overlapping-gallery-clone" aria-hidden="true">
                   {HOME_SERVICE_CARDS.map((card) => (
-                    <li key={`clone-${card.title}`} className="overlapping-slide">
+                    <div key={`clone-${card.title}`} className="overlapping-slide">
                       <div className="item-content" />
-                    </li>
+                    </div>
                   ))}
-                </ul>
+                </div>
 
-                <ul ref={galleryRef} className="overlapping-gallery">
+                <div ref={galleryRef} className="overlapping-gallery">
                   {HOME_SERVICE_CARDS.map((card, index) => (
-                    <li key={card.title} className="overlapping-slide">
+                    <div key={card.title} className="overlapping-slide">
                       <div
                         className={`item-content trigger-item hover-ball ball-blur${
                           index === 0 ? ' flip-completed' : ''
@@ -197,9 +197,9 @@ export function OverlappingServicesShowcase() {
                           </div>
                         </div>
                       </div>
-                    </li>
+                    </div>
                   ))}
-                </ul>
+                </div>
 
                 <div ref={endPinRef} className="overlapping-gallery-end-pin" />
               </div>

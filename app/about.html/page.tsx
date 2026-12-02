@@ -7,14 +7,22 @@ import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
 import { TeamSlider } from '@/components/portfolio/ProjectSlider';
 import { ABOUT_SERVICES, ABOUT_TEAM, WALL_TRAIL_IMAGES } from '@/lib/services';
-import { buildPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
+import { buildPageMetadata, getBreadcrumbJsonLd, getWebPageJsonLd } from '@/lib/seo';
+import { SITE_CONFIG } from '@/lib/site-config';
 
 export const metadata = buildPageMetadata({
-  title: 'About Us — Vision, Team & End-to-End Capabilities',
+  title: 'About Terra72 — Architecture Firms in Chennai | Studio & Team',
   description:
-    'Meet the Terra72 architecture, interior design, and PMC team led by founder Prasanth Kumar in Chennai. Explore our 10 integrated design and project delivery capabilities.',
+    'Meet the Terra72 architecture, interior design, and PMC studio led by founder Prasanth Kumar at Guindy, Chennai. Explore our design team and 10 integrated project delivery capabilities.',
   path: '/about.html',
   image: '/images/team.webp',
+  keywords: [
+    'Terra72 Chennai',
+    'Architecture firms in Chennai',
+    'Prasanth Kumar Terra72',
+    'Guindy architects Chennai',
+    'Architectural design studio Chennai',
+  ],
 });
 
 export default function AboutPage() {
@@ -22,12 +30,24 @@ export default function AboutPage() {
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about.html' },
   ]);
+  const webPage = getWebPageJsonLd({
+    type: 'AboutPage',
+    path: '/about.html',
+    title: 'About Terra72 — Architecture Firms in Chennai | Studio & Team',
+    description:
+      'Studio overview, multidisciplinary team, and end-to-end architecture, interior, and PMC services from Guindy, Chennai.',
+    image: '/images/team.webp',
+  });
 
   return (
     <PageShell theme="dark-content" bgColor="#f4f4f4">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPage) }}
       />
 
       {/* Hero Section */}
@@ -105,15 +125,17 @@ export default function AboutPage() {
             <div className="one_half" />
 
             <div className="one_half">
-              <h5>Our Story</h5>
+              <h3>Our Story &amp; Chennai Studio</h3>
               <p>
-                Terra72 was founded with the vision of creating environments that balance
-                functionality, aesthetics, and sustainability. Every project we undertake reflects
-                our belief in precision, integrity, and design excellence.
+                Terra72 was founded by Prasanth Kumar with the vision of creating environments that
+                balance functionality, aesthetics, and sustainability. Operating from our studio at{' '}
+                {SITE_CONFIG.addressSingleLine}, every project reflects precision, integrity, and
+                design clarity.
               </p>
               <p>
-                From residential communities to commercial landmarks, Terra72 delivers spaces that
-                stand as symbols of trust and innovation.
+                From residential communities and private villas in Chennai to corporate interiors,
+                institutional facilities, and large-scale mixed-use developments, Terra72 brings
+                integrated Architecture, Interiors, and PMC under one accountable team.
               </p>
             </div>
           </ImageTrailSection>
@@ -151,8 +173,10 @@ export default function AboutPage() {
               data-bg-color="#f4f4f4"
             >
               <div className="two_fourth col_align_start">
-                <h2 className="big-title no-margins">{service.number}</h2>
-                <h5>{service.title}</h5>
+                <p className="t72-service-badge secondary-font">{service.number}</p>
+                <h2 className="big-title no-margins" style={{ fontSize: 'clamp(28px, 3vw, 42px)', marginBottom: 14 }}>
+                  {service.title}
+                </h2>
                 <figure className="service-media">
                   <Image
                     src={service.image}
