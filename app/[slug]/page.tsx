@@ -5,10 +5,12 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
-import { ProjectSlider } from '@/components/portfolio/ProjectSlider';
-import { ScrollDownButton } from '@/components/common/ScrollDownButton';
-import { HeroReveal } from '@/components/common/HeroReveal';
+import {
+  ProjectGalleryGrid,
+  ProjectHeroFrame,
+} from '@/components/portfolio/ProjectShowcaseGallery';
 import { PROJECTS, getProjectBySlug } from '@/lib/projects';
+import { getProjectNarrative } from '@/lib/project-narratives';
 import {
   ORG_ID,
   buildCanonicalUrl,
@@ -110,6 +112,7 @@ export default async function ProjectDetailPage({
   }
 
   const serviceInfo = CATEGORY_SERVICE_MAP[project.category];
+  const narrative = getProjectNarrative(project);
   const projectUrl = buildCanonicalUrl(`/${project.slug}`);
 
   const relatedProjects = PROJECTS.filter(
@@ -156,6 +159,9 @@ export default async function ProjectDetailPage({
       : undefined,
   };
 
+  const viewCount =
+    project.galleryImages.length > 0 ? project.galleryImages.length : 1;
+
   return (
     <PageShell theme="dark-content" bgColor="#f4f4f4">
       <script
@@ -171,138 +177,221 @@ export default async function ProjectDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(creativeWorkJsonLd) }}
       />
 
-      {/* Project Hero */}
-      <div id="hero" className="has-media autoscroll">
-        <HeroReveal>
-          <div id="hero-caption" className="content-full-width">
-            <div className="inner">
-              <h1 className="hero-title caption-timeline">
-                <span className="word-wrapper">
-                  <span>{project.title}</span>
-                </span>
-              </h1>
-            </div>
-          </div>
-        </HeroReveal>
+      {/* Architectural Case Study Hero */}
+      <header className="t72-project-hero">
+        <div className="t72-seo-container">
+          <nav aria-label="Breadcrumb" className="t72-breadcrumb">
+            <Link href="/">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/portfolio.html">Portfolio</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={`/portfolio.html?filter=${project.category}`}>
+              {serviceInfo.categoryName}
+            </Link>
+            <span aria-hidden="true">/</span>
+            <span>{project.title}</span>
+          </nav>
 
-        <div id="hero-footer" className="secondary-font">
-          <div className="hero-footer-left">
-            <div className="info-text">
-              <span>{project.location}</span>
-            </div>
-          </div>
+          <p className="t72-seo-eyebrow secondary-font">{narrative.eyebrow}</p>
+          <h1 className="t72-project-h1">{project.title}</h1>
+          <p className="t72-project-lead">{narrative.leadParagraph}</p>
 
-          <div className="hero-footer-center">
-            <ScrollDownButton targetId="hero-media" />
-          </div>
-
-          <div className="hero-footer-right">
-            <div className="info-text">
-              <span>{project.metaRight}</span>
+          {/* Architectural Fact Strip */}
+          <dl className="t72-project-specs">
+            <div className="t72-project-spec-item">
+              <dt className="secondary-font">Location</dt>
+              <dd>{project.location || 'Chennai Region'}</dd>
             </div>
-          </div>
+            <div className="t72-project-spec-item">
+              <dt className="secondary-font">Year</dt>
+              <dd>{narrative.parsedMeta.year}</dd>
+            </div>
+            <div className="t72-project-spec-item">
+              <dt className="secondary-font">Built-up Scale</dt>
+              <dd>{narrative.parsedMeta.builtUpArea}</dd>
+            </div>
+            <div className="t72-project-spec-item">
+              <dt className="secondary-font">Discipline</dt>
+              <dd>{serviceInfo.categoryName}</dd>
+            </div>
+          </dl>
+
+          <ProjectHeroFrame
+            heroImage={project.heroImage}
+            allImages={project.galleryImages}
+            projectTitle={project.title}
+            altText={`${project.title} — ${serviceInfo.categoryName} in ${project.location}`}
+          />
         </div>
-      </div>
+      </header>
 
-      {/* Hero Media Section */}
-      <div
-        id="hero-media"
-        className="change-header-color"
-        style={{ position: 'relative', minHeight: '65vh', overflow: 'hidden' }}
-      >
-        <div id="hero-media-effects" className="parallax-scroll-media">
-          <div id="hero-media-wrapper" style={{ position: 'relative', width: '100%', height: '75vh' }}>
-            <Image
-              src={project.heroImage}
-              alt={`${project.title} — ${serviceInfo.categoryName} in ${project.location}`}
-              className="item-image"
-              fill
-              priority
-              sizes="100vw"
-              style={{ objectFit: 'cover' }}
-            />
-          </div>
-        </div>
-      </div>
+      {/* Elaborate Architectural Narrative + Consultation Sidebar */}
+      <section className="t72-project-narrative-section" aria-label="Architectural Brief and Scope">
+        <div className="t72-seo-container">
+          <div className="t72-project-narrative-grid">
+            <div className="t72-project-story">
+              <p className="t72-seo-eyebrow secondary-font">DESIGN &amp; EXECUTION BRIEF</p>
+              <h2 className="t72-seo-h2">Spatial Approach &amp; Architectural Detailing</h2>
+              <p className="t72-project-copy">{project.description}</p>
+              <p className="t72-project-copy">{narrative.spatialParagraph}</p>
+              <p className="t72-project-copy">{narrative.coordinationParagraph}</p>
 
-      {/* Main Content */}
-      <div id="main-content">
-        <div id="main-page-content">
-          {project.galleryImages.length > 0 && (
-            <ProjectSlider images={project.galleryImages} projectTitle={project.title} />
-          )}
-
-          {/* Project Capabilities Highlight */}
-          <div
-            className="content-row small row_padding_top row_padding_bottom light-section text-align-center"
-            data-bgcolor="#f4f4f4"
-          >
-            <div className="one_full">
-              <div className="pinned-lists-wrapper brick-mode">
-                <ul className="pinned-lists heading-1">
-                  {project.highlights.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
+              <div className="t72-project-deliverables">
+                {narrative.deliverableBlocks.map((block) => (
+                  <div key={block.title} className="t72-project-deliverable-card">
+                    <h3>{block.title}</h3>
+                    <p>{block.detail}</p>
+                  </div>
+                ))}
               </div>
             </div>
+
+            <aside className="t72-project-sidebar" aria-label="Studio Consultation Details">
+              <p className="t72-project-sidebar-eyebrow secondary-font">
+                TERRA72 · GUINDY, CHENNAI
+              </p>
+              <h2 className="t72-project-sidebar-title">
+                Planning a Similar {serviceInfo.categoryName.replace(' Architecture', '')} Commission?
+              </h2>
+              <p className="t72-project-sidebar-text">
+                Share your plot location, area target, and schedule with our multidisciplinary
+                architecture, interior design, and PMC team.
+              </p>
+
+              <ul className="t72-project-sidebar-list secondary-font">
+                <li>
+                  <span>Practice</span>
+                  <strong>{serviceInfo.label}</strong>
+                </li>
+                <li>
+                  <span>Studio Address</span>
+                  <strong>Guindy, Chennai - 600032</strong>
+                </li>
+                <li>
+                  <span>Direct Line</span>
+                  <strong>{SITE_CONFIG.phoneDisplay}</strong>
+                </li>
+                <li>
+                  <span>Visual Archive</span>
+                  <strong>
+                    {viewCount} {viewCount === 1 ? 'Documented View' : 'Documented Views'}
+                  </strong>
+                </li>
+              </ul>
+
+              <div className="t72-project-sidebar-actions">
+                <Link href="/contact.html" className="t72-sidebar-btn-primary">
+                  Request Project Consultation &rarr;
+                </Link>
+                <Link href="/tcalc.html" className="t72-sidebar-btn-secondary">
+                  Estimate Construction Budget &rarr;
+                </Link>
+                <Link href={serviceInfo.href} className="t72-sidebar-btn-secondary">
+                  {serviceInfo.label} &rarr;
+                </Link>
+              </div>
+            </aside>
           </div>
+        </div>
+      </section>
 
-          {/* Factual Project Context & Internal Graph */}
-          <section className="t72-seo-section" aria-label="Project Summary and Related Services">
-            <div className="t72-seo-container">
-              <nav aria-label="Breadcrumb" className="t72-breadcrumb">
-                <Link href="/">Home</Link>
-                <span aria-hidden="true">/</span>
-                <Link href="/portfolio.html">Portfolio</Link>
-                <span aria-hidden="true">/</span>
-                <span>{project.title}</span>
-              </nav>
-
-              <div className="t72-seo-head">
-                <p className="t72-seo-eyebrow secondary-font">PROJECT OVERVIEW</p>
+      {/* Curated Lightbox Gallery */}
+      {project.galleryImages.length > 0 && (
+        <section className="t72-seo-section" aria-label="Curated Architectural Gallery">
+          <div className="t72-seo-container">
+            <div className="t72-insights-header">
+              <div>
+                <p className="t72-seo-eyebrow secondary-font">VISUAL DOCUMENTATION</p>
                 <h2 className="t72-seo-h2">
-                  {project.title} — {project.location}
+                  Project Gallery ({project.galleryImages.length}{' '}
+                  {project.galleryImages.length === 1 ? 'Plate' : 'Plates'})
                 </h2>
                 <p className="t72-seo-lead">
-                  {project.description} Documented deliverables cover{' '}
-                  {project.highlights.join(', ')} managed from Terra72&apos;s Guindy, Chennai studio.
+                  Select any image below to inspect full-resolution architectural renders and site
+                  views in the lightbox viewer.
                 </p>
               </div>
-
-              <div className="t72-archive-strip">
-                <Link href={serviceInfo.href} className="t72-archive-pill">
-                  Explore {serviceInfo.label} &rarr;
-                </Link>
-                <Link href={`/portfolio.html?filter=${project.category}`} className="t72-archive-pill">
-                  More {serviceInfo.categoryName} Projects &rarr;
-                </Link>
-                <Link href="/tcalc.html" className="t72-archive-pill">
-                  Estimate Similar Project Cost &rarr;
-                </Link>
-                <Link href="/contact.html" className="t72-archive-pill">
-                  Request Consultation &rarr;
+              <div className="t72-insights-header-cta">
+                <Link href="/portfolio.html" className="t72-archive-pill">
+                  &larr; Back to Portfolio
                 </Link>
               </div>
-
-              {relatedProjects.length > 0 && (
-                <div style={{ marginTop: 28 }}>
-                  <h3 style={{ fontSize: 18, fontWeight: 700, margin: '0 0 10px 0' }}>
-                    Related {serviceInfo.categoryName} Projects
-                  </h3>
-                  <div className="t72-archive-strip">
-                    {relatedProjects.map((rel) => (
-                      <Link key={rel.slug} href={`/${rel.slug}`} className="t72-archive-pill">
-                        {rel.title} ({rel.location}) &rarr;
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              )}
             </div>
-          </section>
-        </div>
-      </div>
+
+            <ProjectGalleryGrid images={project.galleryImages} projectTitle={project.title} />
+          </div>
+        </section>
+      )}
+
+      {/* Related Projects with High-End Card Grid */}
+      {relatedProjects.length > 0 && (
+        <section className="t72-seo-section" aria-label="Related Portfolio Projects">
+          <div className="t72-seo-container">
+            <div className="t72-insights-header">
+              <div>
+                <p className="t72-seo-eyebrow secondary-font">CONTINUE EXPLORING</p>
+                <h2 className="t72-seo-h2">Related {serviceInfo.categoryName} Work</h2>
+              </div>
+              <div className="t72-insights-header-cta">
+                <Link
+                  href={`/portfolio.html?filter=${project.category}`}
+                  className="t72-archive-pill"
+                >
+                  All {serviceInfo.categoryName} &rarr;
+                </Link>
+              </div>
+            </div>
+
+            <div className="t72-insights-grid t72-insights-grid-3">
+              {relatedProjects.map((rel) => (
+                <article key={rel.slug} className="t72-insight-card">
+                  <Link
+                    href={`/${rel.slug}`}
+                    className="t72-insight-media-link"
+                    aria-label={rel.title}
+                  >
+                    <div className="t72-insight-media">
+                      <Image
+                        src={rel.heroImage}
+                        alt={`${rel.title} — ${rel.location}`}
+                        fill
+                        sizes="(max-width: 640px) 92vw, (max-width: 1180px) 46vw, 30vw"
+                        style={{ objectFit: 'cover' }}
+                      />
+                    </div>
+                  </Link>
+                  <div className="t72-insight-body">
+                    <div className="t72-insight-meta secondary-font">
+                      <span className="t72-insight-category">{rel.location}</span>
+                    </div>
+                    <h3 className="t72-insight-title">
+                      <Link href={`/${rel.slug}`}>{rel.title}</Link>
+                    </h3>
+                    <p className="t72-insight-excerpt">{rel.metaRight}</p>
+                    <div className="t72-insight-footer secondary-font">
+                      <span className="t72-insight-reading">
+                        {rel.galleryImages.length} Views
+                      </span>
+                      <Link href={`/${rel.slug}`} className="t72-insight-read-link">
+                        Explore Project &rarr;
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            <div className="t72-archive-strip" style={{ marginTop: 26 }}>
+              <Link href={serviceInfo.href} className="t72-archive-pill">
+                Explore {serviceInfo.label} &rarr;
+              </Link>
+              <Link href={narrative.insightHref} className="t72-archive-pill">
+                {narrative.insightLabel} &rarr;
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       <PageNavBanner href={project.nextHref} title={project.nextTitle} />
     </PageShell>

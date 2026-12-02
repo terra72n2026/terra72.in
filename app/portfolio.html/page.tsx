@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { PageShell } from '@/components/layout/PageShell';
+import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { PortfolioGrid } from '@/components/portfolio/PortfolioGrid';
 import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
 import { PROJECTS } from '@/lib/projects';
@@ -106,6 +107,8 @@ export default function PortfolioPage() {
           <FaqSection eyebrow="PORTFOLIO FAQS" heading="Portfolio Overview & Project FAQs" faqs={PORTFOLIO_FAQS} />
         </div>
       </div>
+
+      <PageNavBanner href="/contact.html" title="Let's Talk." subtitleTop="Discuss Your Project" />
     </PageShell>
   );
 }
