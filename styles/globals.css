@@ -399,21 +399,123 @@ body {
 }
 
 /* Interactive trail wrapper */
-.images-trail-wrapper {
+.row-trail {
   position: relative;
-  min-height: 80px;
+  overflow: hidden;
+}
+
+.images-trail-wrapper {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
 }
 
 .images-trail-wrapper .trail-img {
-  position: fixed;
+  position: absolute;
   width: 180px;
   height: 120px;
   object-fit: cover;
   border-radius: 6px;
   pointer-events: none;
   opacity: 0;
-  z-index: 50;
+  z-index: 10;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Guarantee legacy .pinned-row never hides content when JS scroll trigger isn't attached */
+.pinned-row {
+  opacity: 1 !important;
+}
+
+.t72-services-wrapper {
+  background: #f4f4f4;
+  color: #111827;
+}
+
+.t72-service-band {
+  scroll-margin-top: 96px;
+  padding: clamp(44px, 6vw, 76px) clamp(20px, 5vw, 80px);
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  background: #f4f4f4;
+}
+
+.t72-service-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .t72-service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.t72-service-title {
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 18px 0;
+  color: #111827 !important;
+}
+
+.t72-service-subtitle {
+  font-size: clamp(19px, 2vw, 24px);
+  font-weight: 500;
+  line-height: 1.45;
+  margin: 0 0 20px 0;
+  color: #111827 !important;
+}
+
+.t72-service-divider {
+  border: 0;
+  height: 1px;
+  background: rgba(17, 24, 39, 0.16);
+  margin: 0 0 22px 0;
+  width: 100%;
+}
+
+.t72-service-bullets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 640px) {
+  .t72-service-bullets {
+    grid-template-columns: 1fr;
+  }
+}
+
+.t72-service-bullets li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #1f2937 !important;
+  font-weight: 500;
+}
+
+.t72-service-bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: #b45309;
+}
+
+.t72-service-actions {
+  margin-top: 24px;
 }
 
 /* Contact form alert styles */
@@ -456,10 +558,10 @@ body {
 
 .t72-service-badge {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #7a5e0b;
+  color: #78350f !important;
   margin: 0 0 8px 0;
 }
 

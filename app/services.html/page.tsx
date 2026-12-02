@@ -1,10 +1,10 @@
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { ImageTrailSection } from '@/components/common/ImageTrailSection';
 import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
+import { ServiceShowcaseList } from '@/components/common/ServiceShowcaseList';
 import { CORE_SERVICES, SERVICE_TRAIL_IMAGES } from '@/lib/services';
 import { buildPageMetadata, getBreadcrumbJsonLd, getServiceJsonLd, getWebPageJsonLd } from '@/lib/seo';
 import { SITE_CONFIG } from '@/lib/site-config';
@@ -82,7 +82,7 @@ export default function ServicesPage() {
         <div id="main-page-content">
           {/* Intro with Trail */}
           <ImageTrailSection images={SERVICE_TRAIL_IMAGES}>
-            <div className="one_full" style={{ paddingTop: 90 }}>
+            <div className="one_full" style={{ paddingTop: 32 }}>
               <h1 className="big-title no-margins">Integrated Architecture, Interiors &amp; PMC</h1>
               <p
                 className="secondary-font"
@@ -138,56 +138,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Core Services */}
-          {CORE_SERVICES.map((service, idx) => (
-            <div
-              key={service.id}
-              id={service.id}
-              className="content-row pinned-row full row_padding_top row_padding_bottom row_padding_left row_padding_right light-section row_full_height_desktop bg-left-img"
-              data-bg-color="#f4f4f4"
-            >
-              <div className="two_fourth col_align_start">
-                <p className="t72-service-badge secondary-font">{service.number}</p>
-                <h2
-                  className="big-title no-margins"
-                  style={{ fontSize: 'clamp(28px, 3vw, 42px)', marginBottom: 14 }}
-                >
-                  {service.title}
-                </h2>
-
-                <figure className="service-media">
-                  <Image
-                    src={service.image}
-                    alt={service.imageAlt}
-                    title={service.imageTitle}
-                    width={900}
-                    height={660}
-                    priority={idx === 0}
-                    sizes="(max-width: 768px) 100vw, 45vw"
-                    style={{ width: '100%', height: 'auto', borderRadius: 8 }}
-                  />
-                </figure>
-              </div>
-
-              <div className="two_fourth col_align_start">
-                <hr className="destroy" />
-                <hr className="destroy" />
-                <h3>{service.subtitle}</h3>
-                <hr />
-                <hr className="animated-line has-animation" />
-                {Array.from({ length: Math.ceil(service.bullets.length / 2) }).map((_, colIdx) => (
-                  <div key={colIdx} className="one_third col_align_start">
-                    <ul className="moz-lists secondary-font">
-                      {service.bullets.slice(colIdx * 2, colIdx * 2 + 2).map((b) => (
-                        <li key={b} className="link">
-                          {b}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ))}
+          <ServiceShowcaseList services={CORE_SERVICES} priorityFirst />
 
           {/* Specialist Chennai Service Hubs */}
           <section className="t72-seo-section" aria-label="Chennai Service Landing Pages">

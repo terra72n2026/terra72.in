@@ -32,13 +32,14 @@ export function ImageTrailSection({
     const imgs = container.querySelectorAll<HTMLImageElement>('.trail-img');
     if (!imgs.length) return;
 
+    const rect = container.getBoundingClientRect();
     const img = imgs[indexRef.current % imgs.length];
     indexRef.current += 1;
 
     gsap.killTweensOf(img);
     gsap.set(img, {
-      left: e.clientX - 90,
-      top: e.clientY - 60,
+      left: e.clientX - rect.left - 90,
+      top: e.clientY - rect.top - 60,
       scale: 0.75,
       opacity: 0.85,
       rotation: (Math.random() - 0.5) * 12,

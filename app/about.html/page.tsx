@@ -6,6 +6,7 @@ import { ImageTrailSection } from '@/components/common/ImageTrailSection';
 import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
 import { TeamSlider } from '@/components/portfolio/ProjectSlider';
+import { ServiceShowcaseList } from '@/components/common/ServiceShowcaseList';
 import { ABOUT_SERVICES, ABOUT_TEAM, WALL_TRAIL_IMAGES } from '@/lib/services';
 import { buildPageMetadata, getBreadcrumbJsonLd, getWebPageJsonLd } from '@/lib/seo';
 import { SITE_CONFIG } from '@/lib/site-config';
@@ -165,51 +166,7 @@ export default function AboutPage() {
           </div>
 
           {/* 10 Services */}
-          {ABOUT_SERVICES.map((service) => (
-            <div
-              key={service.id}
-              id={service.id}
-              className="content-row pinned-row full row_padding_top row_padding_bottom row_padding_left row_padding_right light-section row_full_height_desktop bg-left-img"
-              data-bg-color="#f4f4f4"
-            >
-              <div className="two_fourth col_align_start">
-                <p className="t72-service-badge secondary-font">{service.number}</p>
-                <h2 className="big-title no-margins" style={{ fontSize: 'clamp(28px, 3vw, 42px)', marginBottom: 14 }}>
-                  {service.title}
-                </h2>
-                <figure className="service-media">
-                  <Image
-                    src={service.image}
-                    alt={service.imageAlt}
-                    title={service.imageTitle}
-                    width={900}
-                    height={660}
-                    sizes="(max-width: 768px) 100vw, 45vw"
-                    style={{ width: '100%', height: 'auto', borderRadius: 8 }}
-                  />
-                </figure>
-              </div>
-
-              <div className="two_fourth col_align_start">
-                <hr className="destroy" />
-                <hr className="destroy" />
-                <h3>{service.subtitle}</h3>
-                <hr />
-                <hr className="animated-line has-animation" />
-                {[0, 2, 4].map((startIdx) => (
-                  <div key={startIdx} className="one_third col_align_start">
-                    <ul className="moz-lists secondary-font">
-                      {service.bullets.slice(startIdx, startIdx + 2).map((b) => (
-                        <li key={b} className="link">
-                          {b}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ))}
+          <ServiceShowcaseList services={ABOUT_SERVICES} ctaHref="/services.html" />
 
           {/* Divider */}
           <div className="content-row full dark-section change-header-color" data-bgcolor="#0c0c0c">
