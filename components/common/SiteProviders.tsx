@@ -13,6 +13,7 @@ gsap.registerPlugin(ScrollTrigger);
 export interface LightboxItem {
   src: string;
   caption?: string;
+  href?: string;
 }
 
 interface LightboxContextValue {
@@ -85,10 +86,14 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
-  // Body scroll lock for overlays
+  // Body scroll lock & focus management for overlays
   useEffect(() => {
     if (lbOpen || popupOpen) {
       document.body.style.overflow = 'hidden';
+      if (lbOpen) {
+        const closeBtn = document.getElementById('lightbox-close');
+        window.requestAnimationFrame(() => closeBtn?.focus({ preventScroll: true }));
+      }
     } else {
       document.body.style.overflow = '';
     }
@@ -101,15 +106,19 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (lbOpen) {
-        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeLightbox();
+        }
         if (e.key === 'ArrowLeft') prevLightbox();
         if (e.key === 'ArrowRight') nextLightbox();
       } else if (popupOpen && e.key === 'Escape') {
+        e.preventDefault();
         closeEnquiryPopup();
       }
     };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    window.addEventListener('keydown', onKeyDown, true);
+    return () => window.removeEventListener('keydown', onKeyDown, true);
   }, [lbOpen, popupOpen, closeLightbox, prevLightbox, nextLightbox, closeEnquiryPopup]);
 
   // Lenis smooth scroll + GSAP ScrollTrigger sync + desktop magic cursor
@@ -322,6 +331,7 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
           id="t72-lightbox-modal"
           className={lbOpen ? 'active' : ''}
           aria-hidden={!lbOpen}
+          aria-modal={lbOpen ? 'true' : undefined}
           role="dialog"
           aria-label="Image Lightbox Viewer"
           onClick={(e) => {
@@ -333,11 +343,17 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
             className="lightbox-close-btn"
             id="lightbox-close"
             aria-label="Close Lightbox"
+            title="Close (Esc)"
             onClick={closeLightbox}
           >
             &times;
           </button>
-          <div className="lightbox-container">
+          <div
+            className="lightbox-container"
+            onClick={(e) => {
+              if (e.target === e.currentTarget) closeLightbox();
+            }}
+          >
             {lbItems.length > 1 && (
               <button
                 type="button"
@@ -376,6 +392,24 @@ export function SiteProviders({ children }: { children: React.ReactNode }) {
             </div>
             <div className="lightbox-counter" id="lightbox-counter">
               {lbItems.length ? `${lbIndex + 1} / ${lbItems.length}` : ''}
+            </div>
+            <div className="lightbox-footer-actions">
+              {currentItem?.href && (
+                <Link
+                  href={currentItem.href}
+                  className="lightbox-project-link"
+                  onClick={closeLightbox}
+                >
+                  Open Project Details &rarr;
+                </Link>
+              )}
+              <button
+                type="button"
+                className="lightbox-back-btn"
+                onClick={closeLightbox}
+              >
+                &times; Close Gallery (Esc)
+              </button>
             </div>
           </div>
         </div>

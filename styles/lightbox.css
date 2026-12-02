@@ -142,6 +142,51 @@
     font-family: 'Roboto Mono', monospace;
 }
 
+.lightbox-footer-actions {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.lightbox-project-link,
+.lightbox-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.lightbox-project-link {
+    background: rgba(212, 175, 55, 0.16);
+    border: 1px solid rgba(212, 175, 55, 0.55);
+    color: #f3d574;
+}
+
+.lightbox-project-link:hover {
+    background: #d4af37;
+    color: #000000;
+}
+
+.lightbox-back-btn {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+}
+
+.lightbox-back-btn:hover {
+    background: rgba(255, 255, 255, 0.24);
+    border-color: #ffffff;
+}
+
 /* Mobile Responsive */
 @media (max-width: 768px) {
     .lightbox-prev {
