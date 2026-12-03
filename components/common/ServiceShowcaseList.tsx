@@ -1,6 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { EnquiryTriggerButton } from '@/components/common/EnquiryTriggerButton';
 import type { ServiceItem } from '@/types/site';
 
 interface ServiceShowcaseListProps {
@@ -76,19 +77,25 @@ export function ServiceShowcaseList({
                     <li key={bullet}>{bullet}</li>
                   ))}
                 </ul>
-                {landingLink ? (
-                  <div className="t72-service-actions">
+                <div className="t72-service-actions">
+                  {landingLink ? (
                     <Link href={landingLink.href} className="t72-archive-pill">
                       {landingLink.label} &rarr;
                     </Link>
-                  </div>
-                ) : ctaHref ? (
-                  <div className="t72-service-actions">
+                  ) : ctaHref ? (
                     <Link href={ctaHref} className="t72-archive-pill">
-                      Discuss This Service &rarr;
+                      Explore Core Services &rarr;
                     </Link>
-                  </div>
-                ) : null}
+                  ) : null}
+                  <EnquiryTriggerButton
+                    className="t72-archive-pill t72-archive-pill-cta"
+                    subject={service.title}
+                    interest={service.title}
+                    sourceLabel={`Services Showcase — ${service.title}`}
+                  >
+                    Enquire About {service.title} &rarr;
+                  </EnquiryTriggerButton>
+                </div>
               </div>
             </div>
           </section>

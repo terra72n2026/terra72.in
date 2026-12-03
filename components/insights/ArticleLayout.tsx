@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
+import { EnquiryTriggerButton } from '@/components/common/EnquiryTriggerButton';
 import { ArticleCard } from '@/components/insights/ArticleCard';
 import { getBlogPostingJsonLd, getBreadcrumbJsonLd, getWebPageJsonLd } from '@/lib/seo';
 import { getProjectBySlug } from '@/lib/projects';
@@ -136,9 +137,14 @@ export function ArticleLayout({ article }: ArticleLayoutProps) {
                 </p>
               </div>
               <div className="t72-cta-row" style={{ marginTop: 0 }}>
-                <Link href="/contact.html" className="t72-btn-primary">
+                <EnquiryTriggerButton
+                  className="t72-btn-primary"
+                  subject="New Project Consultation"
+                  interest={article.category}
+                  sourceLabel={`Insights Article — ${article.title}`}
+                >
                   Start a Consultation &rarr;
-                </Link>
+                </EnquiryTriggerButton>
                 <Link href="/insights.html" className="t72-btn-secondary">
                   &larr; Back to Insights
                 </Link>

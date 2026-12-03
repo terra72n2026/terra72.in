@@ -6,6 +6,7 @@ import { PageNavBanner } from '@/components/layout/PageNavBanner';
 import { OverlappingServicesShowcase } from '@/components/portfolio/OverlappingServicesShowcase';
 import { HomeResortGallery } from '@/components/portfolio/HomeResortGallery';
 import { AutoPopupTrigger } from '@/components/common/AutoPopupTrigger';
+import { EnquiryTriggerButton } from '@/components/common/EnquiryTriggerButton';
 import { ScrollDownButton } from '@/components/common/ScrollDownButton';
 import { HeroReveal } from '@/components/common/HeroReveal';
 import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
@@ -237,6 +238,13 @@ export default function HomePage() {
               <Link href="/tcalc.html" className="t72-archive-pill">
                 Construction Cost Estimator &rarr;
               </Link>
+              <EnquiryTriggerButton
+                className="t72-archive-pill t72-archive-pill-cta"
+                subject="New Project Consultation"
+                sourceLabel="Homepage Enquiry CTA"
+              >
+                Start a Project Enquiry &rarr;
+              </EnquiryTriggerButton>
             </div>
           </div>
         </section>

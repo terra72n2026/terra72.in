@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
+import { EnquiryTriggerButton } from '@/components/common/EnquiryTriggerButton';
 import { FaqSection, type FaqItem } from '@/components/common/FaqSection';
 import { getBreadcrumbJsonLd, getServiceJsonLd, getWebPageJsonLd } from '@/lib/seo';
 import { getInsightBySlug } from '@/lib/insights';
@@ -134,9 +135,14 @@ export function ChennaiServiceLanding({
             <p className="t72-seo-lead">{intro}</p>
 
             <div className="t72-cta-row">
-              <Link href="/contact.html" className="t72-btn-primary">
+              <EnquiryTriggerButton
+                className="t72-btn-primary"
+                subject={serviceName}
+                interest={breadcrumbLabel}
+                sourceLabel={`Service Landing — ${breadcrumbLabel}`}
+              >
                 Discuss Your Project
-              </Link>
+              </EnquiryTriggerButton>
               <Link href="/tcalc.html" className="t72-btn-secondary">
                 Estimate Project Budget
               </Link>

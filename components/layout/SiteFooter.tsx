@@ -2,8 +2,11 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { useEnquiryModal } from '@/components/common/SiteProviders';
 
 export function SiteFooter() {
+  const { openEnquiryModal } = useEnquiryModal();
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -51,6 +54,13 @@ export function SiteFooter() {
           <Link href="/turnkey-architecture-pmc-chennai.html">Turnkey &amp; PMC</Link>
           <Link href="/insights.html">Insights</Link>
           <Link href="/contact.html">Contact</Link>
+          <button
+            type="button"
+            className="t72-footer-enquiry-btn"
+            onClick={() => openEnquiryModal({ sourceLabel: 'Footer Enquiry CTA' })}
+          >
+            Enquire
+          </button>
         </nav>
       </div>
     </footer>

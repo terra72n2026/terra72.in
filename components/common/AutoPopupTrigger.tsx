@@ -1,10 +1,10 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useEnquiryPopup } from '@/components/common/SiteProviders';
+import { usePromoPopup } from '@/components/common/SiteProviders';
 
 export function AutoPopupTrigger() {
-  const { openEnquiryPopup } = useEnquiryPopup();
+  const { openPromoPopup } = usePromoPopup();
 
   useEffect(() => {
     let closed = false;
@@ -17,11 +17,11 @@ export function AutoPopupTrigger() {
     if (closed) return;
 
     const timer = window.setTimeout(() => {
-      openEnquiryPopup();
+      openPromoPopup();
     }, 2800);
 
     return () => window.clearTimeout(timer);
-  }, [openEnquiryPopup]);
+  }, [openPromoPopup]);
 
   return null;
 }

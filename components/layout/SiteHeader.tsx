@@ -5,11 +5,11 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { SITE_CONFIG } from '@/lib/site-config';
-import { useEnquiryPopup } from '@/components/common/SiteProviders';
+import { useEnquiryModal } from '@/components/common/SiteProviders';
 
 export function SiteHeader({ isHome = false }: { isHome?: boolean }) {
   const pathname = usePathname();
-  const { openEnquiryPopup } = useEnquiryPopup();
+  const { openEnquiryModal } = useEnquiryModal();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -39,6 +39,7 @@ export function SiteHeader({ isHome = false }: { isHome?: boolean }) {
       id="clapat-header"
       className={`classic-menu invert-header${scrolled ? ' scrolled' : ''}`}
       data-menucolor="#0c0c0c"
+      data-home={isHome ? 'true' : undefined}
     >
       <div id="header-gradient" className="header-gradient" />
 
@@ -83,6 +84,19 @@ export function SiteHeader({ isHome = false }: { isHome?: boolean }) {
               >
                 Cost Estimator
               </Link>
+            </li>
+            <li>
+              <button
+                type="button"
+                id="mobile-enquiry-button"
+                className="t72-mobile-enquiry-btn"
+                onClick={() => {
+                  setMobileOpen(false);
+                  openEnquiryModal({ sourceLabel: 'Mobile Menu Enquiry Button' });
+                }}
+              >
+                Enquire Now
+              </button>
             </li>
           </ul>
         </div>
@@ -131,43 +145,31 @@ export function SiteHeader({ isHome = false }: { isHome?: boolean }) {
           </div>
         </nav>
 
-        {isHome ? (
-          <button
-            type="button"
-            id="header-button"
-            onClick={openEnquiryPopup}
-            style={{ background: 'transparent', border: 'none', padding: 0 }}
-            aria-label="Enquiry"
-          >
-            <div className="button-icon-link right">
-              <div className="icon-wrap-scale">
-                <div className="icon-wrap parallax-wrap">
-                  <div className="button-icon parallax-element">
-                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-                  </div>
+        <button
+          type="button"
+          id="header-button"
+          onClick={() => openEnquiryModal({ sourceLabel: 'Header Enquiry Button' })}
+          style={{
+            background: 'transparent',
+            border: 'none',
+            padding: 0,
+            cursor: 'pointer',
+          }}
+          aria-label="Open Enquiry Form"
+        >
+          <div className="button-icon-link right">
+            <div className="icon-wrap-scale">
+              <div className="icon-wrap parallax-wrap">
+                <div className="button-icon parallax-element">
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </div>
               </div>
-              <div className="button-text sticky">
-                <span data-hover="Enquiry">Enquiry</span>
-              </div>
             </div>
-          </button>
-        ) : (
-          <Link id="header-button" href="/contact.html">
-            <div className="button-icon-link right">
-              <div className="icon-wrap-scale">
-                <div className="icon-wrap parallax-wrap">
-                  <div className="button-icon parallax-element">
-                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-                  </div>
-                </div>
-              </div>
-              <div className="button-text sticky">
-                <span data-hover="Enquiry">Enquiry</span>
-              </div>
+            <div className="button-text sticky">
+              <span data-hover="Enquiry">Enquiry</span>
             </div>
-          </Link>
-        )}
+          </div>
+        </button>
 
         <button
           type="button"

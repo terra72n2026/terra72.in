@@ -48,7 +48,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <div id="hero">
         <HeroReveal>
-          <div id="hero-caption" className="content-full-width full-height-caption-desktop1">
+          <div id="hero-caption" className="content-full-width full-height-caption">
             <div className="inner">
               <h1 className="hero-title caption-timeline">
                 <span className="word-wrapper">
@@ -108,8 +108,14 @@ export default function ContactPage() {
 
             <div className="one_half" />
             <div className="one_half">
-              <hr />
-              <ContactForm />
+              <div className="col_inner">
+                <hr />
+                <ContactForm
+                  variant="page"
+                  inputIdPrefix="page"
+                  sourceLabel="Contact Page Form"
+                />
+              </div>
             </div>
           </div>
 
@@ -152,21 +158,25 @@ export default function ContactPage() {
 
             <div className="one_half" />
             <div className="one_half">
-              <h3>Architectural Designer</h3>
-              <h3>Interior Designer</h3>
-              <h3>Project Manager (PMC)</h3>
-              <h3>Site Engineer</h3>
+              <div className="col_inner">
+                <h3>Architectural Designer</h3>
+                <h3>Interior Designer</h3>
+                <h3>Project Manager (PMC)</h3>
+                <h3>Site Engineer</h3>
+              </div>
             </div>
 
             <div className="one_half" />
             <div className="one_half">
-              <hr />
-              <p className="secondary-font">
-                We&apos;re always looking for <br className="destroy" />
-                motivated people to join our team.
-              </p>
-              <hr />
-              <hr />
+              <div className="col_inner">
+                <hr />
+                <p className="secondary-font">
+                  We&apos;re always looking for <br className="destroy" />
+                  motivated people to join our team.
+                </p>
+                <hr />
+                <hr />
+              </div>
             </div>
           </div>
 

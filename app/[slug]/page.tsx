@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { PageShell } from '@/components/layout/PageShell';
 import { PageNavBanner } from '@/components/layout/PageNavBanner';
+import { EnquiryTriggerButton } from '@/components/common/EnquiryTriggerButton';
 import {
   ProjectGalleryGrid,
   ProjectHeroFrame,
@@ -280,9 +281,14 @@ export default async function ProjectDetailPage({
               </ul>
 
               <div className="t72-project-sidebar-actions">
-                <Link href="/contact.html" className="t72-sidebar-btn-primary">
+                <EnquiryTriggerButton
+                  className="t72-sidebar-btn-primary"
+                  subject="New Project Consultation"
+                  interest={`${project.title} (${serviceInfo.categoryName})`}
+                  sourceLabel={`Project Page — ${project.title}`}
+                >
                   Request Project Consultation &rarr;
-                </Link>
+                </EnquiryTriggerButton>
                 <Link href="/tcalc.html" className="t72-sidebar-btn-secondary">
                   Estimate Construction Budget &rarr;
                 </Link>
